@@ -1,8 +1,15 @@
 Welcome to the bfstop wiki! These pages contain the documentation for the Brute Force Stop plugin (plg_bfstop).
 
 # How to install
-Simply download the zip file with the latest version as described in the README file:
+Download the latest version zip file as described in the README file:
 https://github.com/codeling/bfstop/blob/master/README
+Then install this zip file directly in Joomla by going to "Extensions", under
+"Install extension" select the zip file for upload, start the installation, and
+it should be installed!
+If there are any errors during installation, please report them in the issue tracker
+here on github:
+https://github.com/codeling/bfstop/issues
+
 
 # How to configure
 Go to "Extensions"->"Plugins" and choose "Brute Force Stop" in the appearing list.
