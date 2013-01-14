@@ -1,7 +1,7 @@
 # Download
 Go to the "Code" section, press the ZIP button. This will download the latest and greatest version of the plugin as .zip file.
 
-More details on how to download specific version zip file is described in the [README file](blob/master/README).
+More details on how to download specific version zip file is described in the [README file](https://github.com/codeling/bfstop/blob/master/README).
 
 # Installation
 Then install this zip file directly in Joomla by going to "Extensions", under
