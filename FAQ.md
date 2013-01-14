@@ -3,11 +3,13 @@ In case you have locked yourself out of your own installation, you have two alte
 get back into your Joomla installation:
 * If you have access to the database behind Joomla (e.g. via phpmyadmin), then you can go to
   the table `#__bfstop_bannedip` (where #_ must be replaced by your database prefix); delete the
-  entry with your IP address. If available, this is the preferred method
+  entry with your IP address. If available, this is the preferred method. If not enough time has
+  passed since your last attempt to login, and you're expecting to fail again with the login,
+  also remove the entries for your IP from `#__bfstop_failedlogin`.
 * Alternatively, if you at the moment just have FTP access to the server running Joomla!, you can
   also move the file "bfstop.php" in the folder "plugins/system/bfstop/bfstop.php" to another
   location, e.g. to "plugins/system/bfstop/bfstop.php.bak". Note that this will disable the whole
   plugin, though!
   Since there currently is no way yet to unblock an IP address (other than deleting the IP
-  address manually from the database, as described in the previous point, see also Known
-  issues), you will have to then remove and reinstall the plugin to get it working again.
+  address manually from the database, as described in the previous point, see also [Known
+  issues](Known issues)), you will have to then remove and reinstall the plugin to get it working again.
