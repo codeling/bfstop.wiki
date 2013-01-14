@@ -11,8 +11,8 @@ Note that this will contain work in progress, it's not recommended to use this v
 
 As an alternative to clicking the links above, you can also retrieve these via the [Code]((https://github.com/codeling/bfstop) section.
 * Open the branch/tags dropdown
-** If you want to download the latest snapshot, select "master";
-** If you want to download a specific version, go to the "Tags" tab and select the desired version
+  * If you want to download the latest snapshot, select "master";
+  * If you want to download a specific version, go to the "Tags" tab and select the desired version
 * Press the ZIP button. This will download the plugin as zip file
 
 # Installation
