@@ -1,7 +1,5 @@
-Welcome to the bfstop wiki! These pages contain the documentation for the Brute Force Stop plugin (plg_bfstop).
-
-# What is it / What does it do?
-The plugin monitors each failed login attempt, and logs it to the database. If so configured,
+The Brute Force Stop (bfstop) plugin monitors each failed login attempt, and logs it to the database.
+If so configured,
 it can send out a notification for each or a limited number of failed login attempts per day.
 When running a server which is at least somewhat frequented, this is not such a good idea, as
 there is usually not much to be done when such an attempt happens; so the default option is
@@ -17,3 +15,4 @@ If you want to start using the plugin, have a look at these pages:
 * [Configuration](wiki/Configuration)
 * [Known Issues](wiki/Known Issues)
 * [Roadmap](wiki/Roadmap)
+* [FAQ)(wiki/FAQ)
