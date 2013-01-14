@@ -15,4 +15,4 @@ If you want to start using the plugin, have a look at these pages:
 * [Configuration](wiki/Configuration)
 * [Known Issues](wiki/Known Issues)
 * [Roadmap](wiki/Roadmap)
-* [FAQ)(wiki/FAQ)
+* [FAQ](wiki/FAQ)
