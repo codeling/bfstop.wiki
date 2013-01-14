@@ -1,9 +1,6 @@
 If you can't wait to get started using the plugin:
 * [Download and Installation](wiki/Download and Installation)
 * [Configuration](wiki/Configuration)
-* [Known Issues](wiki/Known Issues)
-* [Roadmap](wiki/Roadmap)
-* [FAQ](wiki/FAQ)
 
 # What is it / What does it do?
 
@@ -17,3 +14,9 @@ amount given in the configuration, the plugin will prevent any further access to
 this IP address - meaning the assumed attacker can not try to login anymore; he will be blocked from accessing your whole Joomla! installation, he only sees a
 (configurable) message that he has exceeded the number of allowed login attempts, and is
 therefore banned. The ban is permanent at the moment, and apart from looking at the database there is no way to see the currently blocked IPs (see also [Known Issues](wiki/Known Issues)).
+
+# Other stuff
+
+* [Known Issues](wiki/Known Issues)
+* [Roadmap](wiki/Roadmap)
+* [Frequently asked questions (FAQ)](wiki/FAQ)
