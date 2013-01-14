@@ -1,10 +1,24 @@
 # Download
-Go to the "Code" section, press the ZIP button. This will download the latest and greatest version of the plugin as .zip file.
+You will usually want to use the latest "stable" version:
+* [Brute Force Stop 0.9.6 (bfstop-0.9.6.zip)](https://github.com/codeling/bfstop/archive/0.9.6.zip)
 
-More details on how to download specific version zip file is described in the [README file](https://github.com/codeling/bfstop/blob/master/README).
+Older versions (not recommend for use):
+* [Brute Force Stop 0.9.5 (bfstop-0.9.5.zip)](https://github.com/codeling/bfstop/archive/0.9.5.zip)
+
+If you feel like experimenting with the latest snapshot:
+* [current snapshot](https://github.com/codeling/bfstop/archive/master.zip)
+Note that this will contain work in progress, it's not recommended to use this version in a productive environment; also, the upgrade mechanism might not fully work as expected when continuously upgrading with this latest snapshot.
+
+As an alternative to clicking the links above, you can also retrieve these via the [Code]((https://github.com/codeling/bfstop) section.
+* Open the branch/tags dropdown
+** If you want to download the latest snapshot, select "master";
+** If you want to download a specific version, go to the "Tags" tab and select the desired version
+* Press the ZIP button. This will download the plugin as zip file
 
 # Installation
-Then install this zip file directly in Joomla by going to "Extensions", under
-"Install extension" select the zip file for upload, start the installation, and
-it should be installed!
-If there are any errors during installation, please report them in the [issue tracker](https://github.com/codeling/bfstop/issues) here on github).
+* In the Joomla! administration backend, click the "Extensions" menu entry.
+* Select the zip file downloaded from github
+* Upload&Install
+* Don't forget to [publish and configure](Configuration) the plugin
+
+If there are any errors during download or installation, please report them in the [issue tracker](https://github.com/codeling/bfstop/issues).
