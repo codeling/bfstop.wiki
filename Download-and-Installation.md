@@ -7,5 +7,4 @@ More details on how to download specific version zip file is described in the [R
 Then install this zip file directly in Joomla by going to "Extensions", under
 "Install extension" select the zip file for upload, start the installation, and
 it should be installed!
-If there are any errors during installation, please report them in [the issue tracker
-here on github](issues).
+If there are any errors during installation, please report them in the [issue tracker](https://github.com/codeling/bfstop/issues) here on github).
