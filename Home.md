@@ -13,7 +13,7 @@ therefore banned. The ban is permanent at the moment (see Known Issues), and apa
 at the database there is no way to see the currently blocked IPs (also see [Known Issues]).
 
 If you want to start using the plugin, have a look at these pages:
-[Download and Installation]
-[Configuration]
-[Known Issues]
-[Release Plan]
+* [Download and Installation](DownloadInstallation)
+* [Configuration](Configuration)
+* [Known Issues](KnownIssues)
+* [Roadmap](Roadmap)
