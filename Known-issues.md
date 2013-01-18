@@ -2,8 +2,7 @@ These issues are known and are being worked on at the moment:
 ### Planned for next release (0.9.8):
 * The plugin doesn't show the blocked IP addresses in the backend
 * The plugin does not provide any way to unblock IP addresses once they're on the list of
-  blocked addresses. The only way to unblock them is to go via the database (see chapter
-  "What to do in case you locked yourself out", first point), or to uninstall and reinstall the plugin.
+  blocked addresses. The only way to unblock them is to go via the database, or to rename the plugin file and then uninstall and reinstall the plugin (see the [Frequently asked questions](https://github.com/codeling/bfstop/wiki/FAQ) "What to do in case you locked yourself out" for more details).
 * The plugin does not provide a way to unblock IP addresses after a certain time has passed
 
 ### For future releases:
