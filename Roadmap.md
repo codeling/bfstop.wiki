@@ -7,7 +7,7 @@ being reported via the [issue tracker](https://github.com/codeling/bfstop/issues
 The plan for the next minor releases:
 - Version 0.9.8  planned for 2012-01-23 (Joomla! 3.0 compatiblity)
 - Version 0.9.9  planned for 2012-02-06 (Enhanced backend with possibility to unblock)
-- Version 0.9.10 planned for 2012-03-13 (Enhanced notification configuration system, i.e. checks whether notifications can be sent successfully via a test email)
+- Version 0.9.10 planned for 2012-03-13 (Enhanced notification system)
 
 ## Past releases
 Also see the [CHANGELOG](https://github.com/codeling/bfstop/blob/master/CHANGELOG)
