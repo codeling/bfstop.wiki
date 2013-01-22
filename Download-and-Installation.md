@@ -4,6 +4,7 @@ You will usually want to use the latest "stable" version:
 
 Old version:
 * [Brute Force Stop 0.9.7 (bfstop-0.9.7.zip)](https://github.com/codeling/bfstop/archive/0.9.7.zip)
+
 Even older versions (not recommend for use, the plugin name changed with version 0.9.7, so you'd have to remove these older versions manually before installing 0.9.7!):
 * [Brute Force Stop 0.9.6 (bfstop-0.9.6.zip)](https://github.com/codeling/bfstop/archive/0.9.6.zip)
 * [Brute Force Stop 0.9.5 (bfstop-0.9.5.zip)](https://github.com/codeling/bfstop/archive/0.9.5.zip)
