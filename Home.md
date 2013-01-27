@@ -18,5 +18,6 @@ therefore banned. The ban is permanent at the moment, and apart from looking at 
 # Other stuff
 
 * [Known Issues](wiki/Known Issues)
+* [Planned Features](wiki/Planned Features)
 * [Roadmap](wiki/Roadmap)
 * [Frequently asked questions (FAQ)](wiki/FAQ)
