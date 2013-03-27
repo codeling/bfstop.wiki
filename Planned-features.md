@@ -1,4 +1,4 @@
-For features planned in the next few versions, see the [Roadmap](wiki/Roadmap).
+For features planned in the next few versions, see the [Roadmap](Roadmap).
 
 This page is more for gathering feature ideas which are not yet 100% clear if and how they should be implemented.
 
