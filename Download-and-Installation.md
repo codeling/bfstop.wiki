@@ -1,8 +1,7 @@
 # Download
 You will usually want to use the latest "stable" version:
 * [Brute Force Stop 0.9.8 (bfstop-0.9.8.zip)](https://github.com/codeling/bfstop/archive/0.9.8.zip)
-* [Older versions](Older Versions)
-* [Unstable/Testing version](Testing Version)
+* In case you are looking for the latest development snapshot version, or an older version, see [Specific Versions](Specific Versions)
 
 # Installation
 * In the Joomla! administration backend, click the "Extensions" menu entry.
