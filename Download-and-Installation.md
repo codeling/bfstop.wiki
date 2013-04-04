@@ -1,6 +1,6 @@
 # Download
 You will usually want to use the latest "stable" version:
-* [Brute Force Stop 0.9.8 (bfstop-0.9.8.zip)](https://github.com/codeling/bfstop/archive/0.9.8.zip)
+* [Brute Force Stop 0.9.9 (bfstop-0.9.9.zip)](https://github.com/codeling/bfstop/archive/0.9.9.zip)
 
 In case you are looking for the latest development snapshot version, or an older version, see [Specific Versions](Specific Versions)
 
