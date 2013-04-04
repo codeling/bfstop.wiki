@@ -1,4 +1,5 @@
 Old versions:
+* [Brute Force Stop 0.9.8 (bfstop-0.9.8.zip)](https://github.com/codeling/bfstop/archive/0.9.8.zip)
 * [Brute Force Stop 0.9.7 (bfstop-0.9.7.zip)](https://github.com/codeling/bfstop/archive/0.9.7.zip)
 
 Even older versions (not recommend for use, the plugin name changed with version 0.9.7, so you'd have to remove these older versions manually before installing 0.9.7!):
