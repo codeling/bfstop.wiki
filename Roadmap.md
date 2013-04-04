@@ -5,11 +5,11 @@ The plan is to first fix the issues mentioned under [Known Issues](Known Issues)
 being reported via the [issue tracker](https://github.com/codeling/bfstop/issues)) with minor releases over the next few months, and then have a Release Candidate in May.
 
 The plan for the next minor releases:
-- Version 0.9.9  planned for beginning of April 2013 (ability to unblock after a configurable period as proposed in https://github.com/codeling/bfstop/issues/2; maybe the ability to inform about remaining attempts as propose in https://github.com/codeling/bfstop/issues/3 or the notification of registered users of blocked attempts with their username as proposed in https://github.com/codeling/bfstop/issues/1)
-- Version 0.9.10 planned for middle to end of April 2013 (Enhanced backend with tables showing logged events and blocked IPs)
+- Version 0.9.10 planned for middle to end of April 2013 (Enhanced backend with tables showing logged events and blocked IPs, maybe the notification of registered users of blocked attempts with their username as proposed in https://github.com/codeling/bfstop/issues/1))
 - Version 0.9.11 planned for May 2013 (Enhanced notification configuration system, i.e. checks whether notifications can be sent successfully via a test email)
 
 ## Past releases
 Also see the [CHANGELOG](https://github.com/codeling/bfstop/blob/master/CHANGELOG)
+* 2012-04-05 - Version 0.9.9 (unblock interval, notify users of remaining attempts)
 * 2012-01-23 - Version 0.9.8 (Joomla! 3.0 compatiblity)
 * 2013-01-15 - Version 0.9.7 (fixing plugin name, install language, uninstall problems, a possible information disclosure).
