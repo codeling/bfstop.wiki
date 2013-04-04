@@ -13,7 +13,8 @@ to not notify about failed login attempts. If the number of failed login attempt
 amount given in the configuration, the plugin will prevent any further access to Joomla! from
 this IP address - meaning the assumed attacker can not try to login anymore; he will be blocked from accessing your whole Joomla! installation, he only sees a
 (configurable) message that he has exceeded the number of allowed login attempts, and is
-therefore banned. The ban is permanent at the moment, and apart from looking at the database there is no way to see the currently blocked IPs (see also [Known Issues](wiki/Known Issues)).
+therefore banned. The ban can be configured to be either permanent or to last a specified time.
+In addition, the plugin can notify about the remaining login attempts (before blocking the IP addresses), and can add a delay after each failed login.
 
 # Other stuff
 
