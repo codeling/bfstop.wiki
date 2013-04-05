@@ -8,6 +8,8 @@ The plan for the next minor releases (can be subject to change):
 - Version 0.9.10 planned for May 2013 (Enhanced backend with tables showing logged events and blocked IPs, maybe the notification of registered users of blocked attempts with their username as proposed in https://github.com/codeling/bfstop/issues/1))
 - Version 0.9.11 planned for roughly June 2013 (Enhanced notification configuration system, i.e. checks whether notifications can be sent successfully via a test email). Probably the last minor version (before 1.0).
 
+See also the [Milestones](https://github.com/codeling/bfstop/issues/milestones)
+
 ## Past releases
 Also see the [CHANGELOG](https://github.com/codeling/bfstop/blob/master/CHANGELOG)
 * 2012-04-05 - Version 0.9.9 (unblock interval, notify users of remaining attempts)
