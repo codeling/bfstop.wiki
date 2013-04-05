@@ -10,8 +10,11 @@ Joomla! User (e.g. the Administrator), then his configured email address will be
 send notifications to, or you can directly specify the email address you want
 notifications to be sent (choose which one you want to be considered with the dropdown list).
 
-If you want you can also take a look at the other settings - you can e.g. determine how many
-notifications per day you want to receive, separately for failed login attempts and for
-blocked IP addresses.
+There are a few other settings if you need them:
+* You can e.g. determine how many notifications per day you want to receive, separately for failed login attempts and for blocked IP addresses.
+* You can configure a delay after each failed login attempt before the answer is sent out, so that brute force attackers are slowed down (though they might just open multiple connections to circumvent that)
+* You can configure to inform the user about the number of attempts he has remaining until his account is blocked
+
+All the settings have descriptions attached to them, which will appear when you hover over the label to the left of the input.
 
 Don't forget to save the options!
