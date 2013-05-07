@@ -18,6 +18,7 @@ In addition, the plugin can notify about the remaining login attempts (before bl
 
 # Other stuff
 
+* [Contributors](wiki/Contributors)
 * [Known Issues](wiki/Known Issues)
 * [Planned Features](wiki/Planned Features)
 * [Roadmap](wiki/Roadmap)
