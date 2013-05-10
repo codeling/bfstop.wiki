@@ -1,4 +1,4 @@
-### What to do in case you locked yourself out
+### What can I do in case I have locked myself out?
 In case you have locked yourself out of your own installation, you have two alternatives to
 get back into your Joomla installation:
 * If you have access to the database behind Joomla (e.g. via phpmyadmin), then you can go to
@@ -13,3 +13,11 @@ get back into your Joomla installation:
   Since there currently is no way yet to unblock an IP address (other than deleting the IP
   address manually from the database, as described in the previous point, see also [Known
   issues](Known issues)), you will have to then remove and reinstall the plugin to get it working again.
+
+### What can I do if something doesn't work as expected?
+Ideally, take a look at your log file first (see "How do I turn on logging?", below), to see if maybe some problem shows up there which you might be able to resolve yourself.
+If you find that something is wrong which you don't think you can do anything about it and which is an error in bfstop, then create an issue here: https://github.com/codeling/bfstop/issues
+
+### How do I turn on logging?
+* Go to the bfstop configuration (Extensions -> Plugins -> "System - Brute Force Stop")
+* Under "Advanced settings", set "Logging" to "enabled".
