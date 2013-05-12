@@ -10,6 +10,7 @@ Even older versions (not recommend for use, the plugin name changed with version
 If you feel like experimenting with the latest snapshot:
 * [current plugin snapshot](https://github.com/codeling/bfstop/archive/master.zip)
 * [current component snapshot](https://github.com/codeling/com_bfstop/archive/master.zip)
+
 **Note:** This might contain work in progress, it's not recommended to use this version in a productive environment; also, there might be inconsistent versions in between the "official releases", so that for example the upgrade mechanism might not fully work as expected when continuously upgrading with this latest snapshot.
 Also note that you will have to manually install both the component and the plugin manually (the package repository (https://github.com/codeling/pkg_bfstop) is only upgraded with new "stable" versions).
 
