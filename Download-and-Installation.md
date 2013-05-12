@@ -1,6 +1,7 @@
 # Download
 You will usually want to use the latest "stable" version:
-* [Brute Force Stop 0.9.9 (bfstop-0.9.9.zip)](https://github.com/codeling/bfstop/archive/0.9.9.zip)
+* [Brute Force Stop 0.9.10 (pkg_bfstop-0.9.10.zip)](https://github.com/codeling/pkg_bfstop/archive/0.9.10.zip)
+**Note:** Starting with version 0.9.10, bfstop is distributed as an extension package instead of a standalone plugin (now also a component is included).
 
 In case you are looking for the latest development snapshot version, or an older version, see [Specific Versions](Specific Versions)
 
