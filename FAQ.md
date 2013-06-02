@@ -21,3 +21,6 @@ If you find that something is wrong which you don't think you can do anything ab
 ### How do I turn on logging?
 * Go to the bfstop configuration (Extensions -> Plugins -> "System - Brute Force Stop")
 * Under "Advanced settings", set "Logging" to "enabled".
+
+### How do I find out what has changed in a new version?
+Check the Changelog: https://github.com/codeling/bfstop/blob/master/CHANGELOG
