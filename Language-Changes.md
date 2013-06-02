@@ -1,11 +1,14 @@
 #  Changes 0.9.10 -> 0.9.11
 ## Changed
 components/com_bfstop/language/xx-XX/xx-XX.plg_system.bfstop.ini:
+```
  FAILED_LOGIN_ATTEMPT (added first parameter site name)
  BLOCKED_IP_ADDRESS_BODY (added second parameter site URL)
  BLOCKED_IP_ADDRESS_SUBJECT (added first parameter site name)
+```
 ## New
 administrator/language/xx-XX/xx-XX.com_bfstop.ini:
+```
  COM_BFSTOP_HEADING_DATE (moved from COM_BFSTOP_HEADING_CRDATE, so probably no change required)
  COM_BFSTOP_HEADING_DURATION="Duration"
  COM_BFSTOP_HEADING_USERNAME="Username"
@@ -16,5 +19,6 @@ administrator/language/xx-XX/xx-XX.com_bfstop.ini:
  COM_BFSTOP_HEADING_BLOCKLIST="Brute Force Stop: Blocked IPs"
  COM_BFSTOP_HEADING_FAILEDLOGINLIST="Brute Force Stop: Failed Logins"
  WARNING_ADMIN_USER_EXISTS="<strong>Warning:</strong> Superuser is using the default username 'admin'. This is a security risk; attackers know that this username exists in many Joomla!-Installations, therefore it is used very commonly in many attacks. To increase security it is recommended to change the username for the Superuser! See also: <a href='http://docs.joomla.org/Security_and_Performance_FAQs#Why_should_I_immediately_change_the_name_of_the_default_admin_user_after_a_new_install.3F' target='_blank'>Joomla! Security and Performance FAQ: Why should I immediately change the name of the default admin user after a new install?</a>"
+```
 
 Where xx-XX is to be replaced by the respective language shortcut, e.g. en-GB for british english.
