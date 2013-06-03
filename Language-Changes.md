@@ -22,6 +22,10 @@ WARNING_ADMIN_USER_EXISTS="<strong>Warning:</strong> Superuser is using the defa
 COM_BFSTOP_BLOCK_ADD="Add"
 COM_BFSTOP_BLOCK_EDIT="Edit"
 COM_BFSTOP_BLOCK_DETAILS="Details"
+COM_BFSTOP_UNBLOCK="Unblock"
+COM_BFSTOP_DESC_IPADDRESS="The IP address to be blocked"
+COM_BFSTOP_DESC_CRDATE="The start date/time of blocking"
+COM_BFSTOP_DESC_DURATION="The duration of the block"
 ```
 
 Where xx-XX is to be replaced by the respective language shortcut, e.g. en-GB for british english.
