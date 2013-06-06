@@ -16,6 +16,7 @@ COM_BFSTOP_HEADING_ERROR="Error"
 COM_BFSTOP_HEADING_ORIGIN="Origin"
 COM_BFSTOP_SUBMENU_BLOCKLIST="Blocked IPs"
 COM_BFSTOP_SUBMENU_FAILEDLOGINLIST="Failed Logins"
+COM_BFSTOP_SUBMENU_SETTINGS="Settings"
 COM_BFSTOP_HEADING_BLOCKLIST="Brute Force Stop: Blocked IPs"
 COM_BFSTOP_HEADING_FAILEDLOGINLIST="Brute Force Stop: Failed Logins"
 WARNING_ADMIN_USER_EXISTS="<strong>Warning:</strong> Superuser is using the default username 'admin'. This is a security risk; attackers know that this username exists in many Joomla!-Installations, therefore it is used very commonly in many attacks. To increase security it is recommended to change the username for the Superuser! See also: <a href='http://docs.joomla.org/Security_and_Performance_FAQs#Why_should_I_immediately_change_the_name_of_the_default_admin_user_after_a_new_install.3F' target='_blank'>Joomla! Security and Performance FAQ: Why should I immediately change the name of the default admin user after a new install?</a>"
@@ -26,6 +27,8 @@ COM_BFSTOP_UNBLOCK="Unblock"
 COM_BFSTOP_DESC_IPADDRESS="The IP address to be blocked"
 COM_BFSTOP_DESC_CRDATE="The start date/time of blocking"
 COM_BFSTOP_DESC_DURATION="The duration of the block"
+TEST_MAIL_BODY="This is a test notification for site %s from bfstop Joomla! plugin."
+TEST_MAIL_SUBJECT="%s: Test Notification"
 ```
 
 Where xx-XX is to be replaced by the respective language shortcut, e.g. en-GB for british english.
