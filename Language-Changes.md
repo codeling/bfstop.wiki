@@ -1,12 +1,17 @@
 #  Changes 0.9.10 -> 0.9.11
-## Changed
+
+components/com_bfstop/language/xx-XX/xx-XX.plg_system.bfstop.sys.ini:
+```
+MAX_BLOCKS_BEFORE_LABEL="Permanent after"
+MAX_BLOCKS_BEFORE_DESC="Determines after how many blocked attempts a permanent block will be set up"
+MAX_BLOCK_NEVER="Never"
+```
 components/com_bfstop/language/xx-XX/xx-XX.plg_system.bfstop.ini:
 ```
 FAILED_LOGIN_ATTEMPT (added first parameter site name)
 BLOCKED_IP_ADDRESS_BODY (added second parameter site URL)
 BLOCKED_IP_ADDRESS_SUBJECT (added first parameter site name)
 ```
-## New
 administrator/language/xx-XX/xx-XX.com_bfstop.ini:
 ```
 COM_BFSTOP_HEADING_DATE (moved from COM_BFSTOP_HEADING_CRDATE, so probably no change required)
