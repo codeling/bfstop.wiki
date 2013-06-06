@@ -31,6 +31,8 @@ TEST_MAIL_BODY="This is a test notification for site %s from bfstop Joomla! plug
 TEST_MAIL_SUBJECT="%s: Test Notification"
 TEST_NOTIFICATION="Test Notification"
 TEST_MAIL_SENT="Sent Message (subject='%s', body='%s') to %s."
+TEST_NOTIFICATION_SUCCESS="Sending the test notification seems to have been successful. Please check that you also received an eMail to the abovementioned address!"
+TEST_NOTIFICATION_FAILED="Sending the test notification failed! Please check your eMail configuration in the Joomla! configuration!"
 ```
 
 Where xx-XX is to be replaced by the respective language shortcut, e.g. en-GB for british english.
