@@ -30,6 +30,7 @@ COM_BFSTOP_DESC_DURATION="The duration of the block"
 TEST_MAIL_BODY="This is a test notification for site %s from bfstop Joomla! plugin."
 TEST_MAIL_SUBJECT="%s: Test Notification"
 TEST_NOTIFICATION="Test Notification"
+TEST_MAIL_SENT="Sent Message (subject='%s', body='%s') to %s."
 ```
 
 Where xx-XX is to be replaced by the respective language shortcut, e.g. en-GB for british english.
