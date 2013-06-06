@@ -3,7 +3,7 @@
 components/com_bfstop/language/xx-XX/xx-XX.plg_system.bfstop.sys.ini:
 ```
 MAX_BLOCKS_BEFORE_LABEL="Permanent after"
-MAX_BLOCKS_BEFORE_DESC="Determines after how many blocked attempts a permanent block will be set up"
+MAX_BLOCKS_BEFORE_DESC="Determines after how many blocked attempts a permanent block will be set up. Blocks which were removed (i.e. unblocked) by token do also count; only those done via the backend will be ignored."
 MAX_BLOCK_NEVER="Never"
 ```
 components/com_bfstop/language/xx-XX/xx-XX.plg_system.bfstop.ini:
