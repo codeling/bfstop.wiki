@@ -11,7 +11,7 @@ ENABLED_FOR_FRONTEND="Only Frontend"
 ENABLED_FOR_BACKEND="Only Backend"
 ENABLED_FOR_BOTH="Frontend and Backend"
 ```
-components/com_bfstop/language/xx-XX/xx-XX.plg_system.bfstop.ini:
+administrator/language/xx-XX/xx-XX.plg_system.bfstop.ini:
 ```
 FAILED_LOGIN_ATTEMPT (added first parameter site name)
 BLOCKED_IP_ADDRESS_BODY (added second parameter site URL)
