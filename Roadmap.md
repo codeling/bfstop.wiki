@@ -1,14 +1,12 @@
 ## Future plan
-The first major stable release (1.0) is planned roughly for summer (at the moment the plan would be about July, but a more detailed plan will be released one month before that); minor releases (0.9.x) will come out in irregular intervals until then.
+The first major stable release (1.0) is planned to come out in the middle of July.
+0.9.11 will be the last minor release before that.
 
-The plan is to first fix the issues mentioned under [Known Issues](Known Issues) (and any eventual bugs
-being reported via the [issue tracker](https://github.com/codeling/bfstop/issues)) with minor releases over the next few months, and then have a Release Candidate in late June.
+The plan between 0.9.11 and 1.0.0 is to find solutions for the remaining issues mentioned under [Known Issues](Known Issues) (and any eventual bugs being reported via the [issue tracker](https://github.com/codeling/bfstop/issues)).
+There will be a Release Candidate in late June / early July.
 
-The plan for the next minor releases (can be subject to change):
-See the [Milestones](https://github.com/codeling/bfstop/issues/milestones) - check their description and the issues linked with them.
+# Upcoming releases
+The [Milestones](https://github.com/codeling/bfstop/issues/milestones) are used to plan versions; check their description and the issues linked with them.
 
 ## Past releases
-Also see the [CHANGELOG](https://github.com/codeling/bfstop/blob/master/CHANGELOG)
-* 2012-04-05 - Version 0.9.9 (unblock interval, notify users of remaining attempts)
-* 2012-01-23 - Version 0.9.8 (Joomla! 3.0 compatiblity)
-* 2013-01-15 - Version 0.9.7 (fixing plugin name, install language, uninstall problems, a possible information disclosure).
+See the bfstop [CHANGELOG](https://github.com/codeling/bfstop/blob/master/CHANGELOG)
