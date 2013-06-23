@@ -1,4 +1,5 @@
 # Changes 0.9.11beta1 -> 0.9.11
+
 en-GB.plg_system_bfstop.sys.ini (Please check the file here for the actual content: https://github.com/codeling/bfstop/blob/master/language/en-GB/en-GB.plg_system_bfstop.sys.ini):
 ```
 -LOGGING_ENABLED_LABEL="Logging"
@@ -22,8 +23,7 @@ admlang/en-GB/en-GB.com_bfstop.ini (Please check the file here for the actual co
 +SETTINGS_VIEW_HINT="Here you can check whether the notification configuration of the bfstop plugin is working. To do so now [...]
 ```
 
- 
-#  Changes 0.9.10 -> 0.9.11beta1
+# Changes 0.9.10 -> 0.9.11beta1
 
 administrator/language/xx-XX/xx-XX.plg_system.bfstop.sys.ini:
 ```
