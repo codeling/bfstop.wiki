@@ -25,8 +25,6 @@ Also note that you will have to manually install both the component and the plug
 
 # Manually retrieving specific versions
 
-As an alternative to clicking the links above, you can also retrieve these via the [Code]((https://github.com/codeling/bfstop) section.
-* Open the branch/tags dropdown
-  * If you want to download the latest snapshot, select "master";
-  * If you want to download a specific version, go to the "Tags" tab and select the desired version
-* Press the ZIP button. This will download the plugin as zip file
+As an alternative to clicking the links above, you can also retrieve old versions in the [Tags section of the package page](https://github.com/codeling/pkg_bfstop/tags). For whatever version you want to download, click the "zip" link there.
+
+For the latest snapshot, an alternative to clicking the link above is going to the [main package page](https://github.com/codeling/pkg_bfstop), and there clicking the "Download ZIP" button.
