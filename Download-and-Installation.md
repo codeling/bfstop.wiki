@@ -1,4 +1,7 @@
 # Download
+
+Warning: There have been reports that the bfstop plugin does not work with the latest 3.1.4 Joomla version. Until these problems have been resolved (which will be reported here by releasing a new version of bfstop) it is recommended to either stick with Joomla version 3.1.1 or to remove bfstop BEFORE the upgrade! For details, see this bug report: https://github.com/codeling/bfstop/issues/39#issuecomment-21666898
+
 You will usually want to use the latest stable package (including the core plugin and a supporting component):
 * [Brute Force Stop 0.9.11 (pkg_bfstop-0.9.11.zip)](https://github.com/codeling/pkg_bfstop/archive/0.9.11.zip)
 
