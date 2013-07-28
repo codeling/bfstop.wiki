@@ -9,7 +9,7 @@ Also note that you will have to manually install both the component and the plug
 
 # Old versions
 
-**Note:** It is recommended to always use the newest version, which is available here: https://github.com/codeling/bfstop/wiki/Download%20and%20Installation. This list is here basically just for reference; some of the old versions are specifically **not recommended for use**, see the hints on each version. Vice versa, if a version doesn't have a hint, that however **doesn't** mean that it doesn't contain any bugs.
+**Note:** It is recommended to always use the newest _stable release version_, which is available here: https://github.com/codeling/bfstop/wiki/Download%20and%20Installation. This list is here basically just for reference; some of the old versions are specifically **not recommended for use**, see the hints on each version. Vice versa, if a version doesn't have a hint, that however **doesn't** mean that it doesn't contain any bugs.
 
 * [Brute Force Stop 0.9.10.2 (pkg_bfstop-0.9.10.2.zip)](https://github.com/codeling/pkg_bfstop/archive/0.9.10.2.zip)
 * [Brute Force Stop 0.9.10.1 (pkg_bfstop-0.9.10.1.zip)](https://github.com/codeling/pkg_bfstop/archive/0.9.10.1.zip) Don't use; contains bug which prevents the plugin from working if permanent block duration is configured (see https://github.com/codeling/bfstop/issues/12).
