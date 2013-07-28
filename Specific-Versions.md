@@ -1,19 +1,3 @@
-# Old versions
-
-**Note:** It is recommended to always use the newest version, which is available here: https://github.com/codeling/bfstop/wiki/Download%20and%20Installation. Some of the old versions are not mentioned here just for reference, they are **not recommended for use**, see the specific hints on each version!
-
-* [Brute Force Stop 0.9.10.2 (pkg_bfstop-0.9.10.2.zip)](https://github.com/codeling/pkg_bfstop/archive/0.9.10.2.zip)
-* <del>[Brute Force Stop 0.9.10.1 (pkg_bfstop-0.9.10.1.zip)](https://github.com/codeling/pkg_bfstop/archive/0.9.10.1.zip)</del> Don't use; contains bug which prevents the plugin from working if permanent block duration is configured (see https://github.com/codeling/bfstop/issues/12).
-* <del>[Brute Force Stop 0.9.10 (pkg_bfstop-0.9.10.zip)](https://github.com/codeling/pkg_bfstop/archive/0.9.10.zip)</del> Don't use; contains bug with executing some SQL (see https://github.com/codeling/bfstop/issues/28), and is not compatible with Joomla! 3 (see https://github.com/codeling/bfstop/issues/20).
-For versions prior to 0.9.10, no package, only the plugin was available:
-* [Brute Force Stop 0.9.9 (bfstop-0.9.9.zip)](https://github.com/codeling/bfstop/archive/0.9.9.zip)
-* [Brute Force Stop 0.9.8 (bfstop-0.9.8.zip)](https://github.com/codeling/bfstop/archive/0.9.8.zip)
-* [Brute Force Stop 0.9.7 (bfstop-0.9.7.zip)](https://github.com/codeling/bfstop/archive/0.9.7.zip)
-
-Even older versions (note that the plugin name changed with version 0.9.7, so you'd have to remove these older versions manually before installing 0.9.7!):
-* [Brute Force Stop 0.9.6 (bfstop-0.9.6.zip)](https://github.com/codeling/bfstop/archive/0.9.6.zip)
-* [Brute Force Stop 0.9.5 (bfstop-0.9.5.zip)](https://github.com/codeling/bfstop/archive/0.9.5.zip)
-
 # Latest development snapshot
 
 If you feel like experimenting with the latest snapshot:
@@ -22,6 +6,23 @@ If you feel like experimenting with the latest snapshot:
 
 **Note:** These versions linked to above will usually contain work in progress; it's **absolutely not recommendable** to use these versions in a productive environment! Additionally, there might be inconsistent versions in between the "official releases", so that for example the upgrade mechanism might not fully work as expected when continuously upgrading with this latest snapshot.
 Also note that you will have to manually install both the component and the plugin manually (the package repository (https://github.com/codeling/pkg_bfstop) is only upgraded with new "stable" versions)!
+
+# Old versions
+
+**Note:** It is recommended to always use the newest version, which is available here: https://github.com/codeling/bfstop/wiki/Download%20and%20Installation. This list is here basically just for reference; some of the old versions are specifically **not recommended for use**, see the hints on each version. Vice versa, if a version doesn't have a hint, that however **doesn't** mean that it doesn't contain any bugs.
+
+* [Brute Force Stop 0.9.10.2 (pkg_bfstop-0.9.10.2.zip)](https://github.com/codeling/pkg_bfstop/archive/0.9.10.2.zip)
+* [Brute Force Stop 0.9.10.1 (pkg_bfstop-0.9.10.1.zip)](https://github.com/codeling/pkg_bfstop/archive/0.9.10.1.zip) Don't use; contains bug which prevents the plugin from working if permanent block duration is configured (see https://github.com/codeling/bfstop/issues/12).
+* [Brute Force Stop 0.9.10 (pkg_bfstop-0.9.10.zip)](https://github.com/codeling/pkg_bfstop/archive/0.9.10.zip) Don't use; contains bug with executing some SQL (see https://github.com/codeling/bfstop/issues/28), and is not compatible with Joomla! 3 (see https://github.com/codeling/bfstop/issues/20).
+
+For versions prior to 0.9.10, no package, only the plugin was available:
+* [Brute Force Stop 0.9.9 (bfstop-0.9.9.zip)](https://github.com/codeling/bfstop/archive/0.9.9.zip)
+* [Brute Force Stop 0.9.8 (bfstop-0.9.8.zip)](https://github.com/codeling/bfstop/archive/0.9.8.zip)
+* [Brute Force Stop 0.9.7 (bfstop-0.9.7.zip)](https://github.com/codeling/bfstop/archive/0.9.7.zip)
+
+Even older versions (note that the plugin name changed with version 0.9.7, so you'd have to remove these older versions manually before installing 0.9.7!):
+* [Brute Force Stop 0.9.6 (bfstop-0.9.6.zip)](https://github.com/codeling/bfstop/archive/0.9.6.zip)
+* [Brute Force Stop 0.9.5 (bfstop-0.9.5.zip)](https://github.com/codeling/bfstop/archive/0.9.5.zip)
 
 # Manually retrieving specific versions
 
