@@ -5,7 +5,9 @@ You will usually want to use the latest stable package (including the core plugi
 
 In case you are looking for the latest development snapshot, or an older version, see [Specific Versions](Specific Versions)
 
-There is a beta version of the upcoming 1.0.0 release available here:
+# Beta of first stable release (1.0.0)
+
+There is a first beta version of the upcoming 1.0.0 release available here:
 * [Brute Force Stop 1.0.0beta1 (pkg_bfstop-1.0.0beta1.zip)](https://github.com/codeling/pkg_bfstop/archive/1.0.0beta1.zip)
 Please remember, this is a beta version; although it doesn't contain too many changes compared to 0.9.11, and although carefully tested, is not recommended for usage in a productive environment. Any comments/reports on issues with it would be highly welcome however!
 
