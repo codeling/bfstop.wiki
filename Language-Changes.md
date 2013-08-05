@@ -1,10 +1,10 @@
 ## Changes 0.9.11 -> 1.0.0beta1
-language/en-GB/en-GB.plg_system_bfstop.sys.ini:
+In the plugin: language/en-GB/en-GB.plg_system_bfstop.sys.ini:
 ```
 +USE_HTTP_ERROR_LABEL="Use HTTP Error"
 +USE_HTTP_ERROR_DESC="If enabled, bfstop will send a status code 403 (Forbidden) if the users' IP address is blocked"
 ```
-admlang/en-GB/en-GB.com_bfstop.ini:
+In the component: admlang/en-GB/en-GB.com_bfstop.ini:
 ```
 +BLOCKED_PERMANENTLY="Blocked permanently" 
 ```
