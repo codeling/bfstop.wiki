@@ -3,3 +3,4 @@
 * Agrusoft (http://www.agrusoft.nl/) - Translations to dutch
 * Flying_Lolo - Translations to french
 * nouespai - Translations to catalan
+* Raven (ravencrow(at)mail.ru)  - Translations to russian
