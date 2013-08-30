@@ -11,17 +11,17 @@ In the component: admlang/en-GB/en-GB.com_bfstop.ini:
 
 ## Changes 0.9.11beta1 -> 0.9.11
 
-en-GB.plg_system_bfstop.sys.ini (Please check the file here for the actual content: https://github.com/codeling/bfstop/blob/master/language/en-GB/en-GB.plg_system_bfstop.sys.ini):
+en-GB.plg_system_bfstop.sys.ini (Please check the file here for the actual content: [https://github.com/codeling/bfstop/blob/master/language/en-GB/en-GB.plg_system_bfstop.sys.ini]):
 ```
 -LOGGING_ENABLED_LABEL="Logging"
--LOGGING_ENABLED_DESC="Determines whether a Logfile about the activities of the plugin should be created (this should only b [...]
+-LOGGING_ENABLED_DESC="Determines whether a Logfile about the activities of the plugin should be created (this should only be necessary in case of a problem; the logfile can be found in the logs directory under the name plg_system_bfstop.log.php)"
 +LOGLEVEL_LABEL="Logging"
-+LOGLEVEL_DESC="Determines whether a Logfile about the activities of the plugin should be created (this should only be neces [...]
-+FATAL="Fatal error"
++LOGLEVEL_DESC="Determines whether a Logfile about the activities of the plugin should be created (this should only be necessary in case of a problem; the logfile can be found in the logs directory under the name plg_system_bfstop.log.php). You can also configure how detailed the log should be; e.g. set to ERROR to only get information about every malfunction into the logfile."
+ BLOCK_NUMBER_LABEL="Block threshold" +FATAL="Fatal error"
 +INFO="Informational message"
 +DEBUG="Detailed information"
 ```
-admlang/en-GB/en-GB.com_bfstop.ini (Please check the file here for the actual content: https://github.com/codeling/com_bfstop/blob/master/admlang/en-GB/en-GB.com_bfstop.ini):
+admlang/en-GB/en-GB.com_bfstop.ini (Please check the file here for the actual content: https://github.com/codeling/com_bfstop/blob/master/admlang/en-GB/en-GB.com_bfstop.ini ):
 ```
 -STILL_BLOCKED="Still Blocked"
 -UNBLOCKED_STATE="Entsperrt am %s"
@@ -31,7 +31,7 @@ admlang/en-GB/en-GB.com_bfstop.ini (Please check the file here for the actual co
 -UNBLOCK_INVALIDID="Invalid id: %d."
 +UNBLOCK_INVALIDID="Invalid id(s): %s."
 +UNBLOCKED_STATE="Unblocked at %s"
-+SETTINGS_VIEW_HINT="Here you can check whether the notification configuration of the bfstop plugin is working. To do so now [...]
++SETTINGS_VIEW_HINT="Here you can check whether the notification configuration of the bfstop plugin is working. To do so now, click the button in the toolbar; a test email will then be sent!"
 ```
 
 ## Changes 0.9.10 -> 0.9.11beta1
