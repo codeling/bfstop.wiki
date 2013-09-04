@@ -17,7 +17,6 @@ en-GB.plg_system_bfstop.sys.ini (Please check the file here for the actual conte
 -LOGGING_ENABLED_DESC="Determines whether a Logfile about the activities of the plugin should be created (this should only be necessary in case of a problem; the logfile can be found in the logs directory under the name plg_system_bfstop.log.php)"
 +LOGLEVEL_LABEL="Logging"
 +LOGLEVEL_DESC="Determines whether a Logfile about the activities of the plugin should be created (this should only be necessary in case of a problem; the logfile can be found in the logs directory under the name plg_system_bfstop.log.php). You can also configure how detailed the log should be; e.g. set to ERROR to only get information about every malfunction into the logfile."
- BLOCK_NUMBER_LABEL="Block threshold"
 +FATAL="Fatal error"
 +INFO="Informational message"
 +DEBUG="Detailed information"
