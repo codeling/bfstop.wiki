@@ -1,4 +1,21 @@
 ## Changes 1.0.0 -> 1.0.1
+In the plugin:
+
+[en-GB].plg_system_bfstop.sys.ini
+```
+DELETE_OLD_ENTRIES_LABEL="Delete old entries"
+DELETE_OLD_ENTRIES_DESC="Delete entries older than the number of weeks given in this field (set to 0 to disable deletion of old entries)."
+ADAPTIVE_DELAY_LABEL="Adaptive Delay"
+ADAPTIVE_DELAY_DESC="Adapt delay to the current rate of failed delays. Will increase the delay whenever there is an increased number of logins as a countermeasure for distributed attacks."
+ADAPTIVE_DELAY_MAX_LABEL="Maximum delay"
+ADAPTIVE_DELAY_MAX_DESC="The maximum delay for the response on failed login attempts when adaptive delay is turned on"
+ADAPTIVE_DELAY_THRSH_MIN_LABEL="Minimum threshold"
+ADAPTIVE_DELAY_THRSH_MIN_DESC="The threshold at which the adaptive delay starts to kick in (measured in number of failed logins in the last hour)"
+ADAPTIVE_DELAY_THRSH_MAX_LABEL="Maximum threshold"
+ADAPTIVE_DELAY_THRSH_MAX_DESC="The threshold at which the adaptive delay reaches the maximum delay (measured in number of failed logins in the last hour)"
+```
+
+[en-GB].plg_system_bfstop.ini
 ```
 -BLOCKED_IP_ADDRESS_BODY="Blocked IP Addresss %1$s because there were too many unsuccessful login attempts in a short time on %2$s. These are the attempts:\n\n%3$s"
 +BLOCKED_IP_ADDRESS_BODY="Blocked IP Addresss %1$s because there were too many unsuccessful login attempts in a short time on %2$s. These are all the attempts from that address that were recorded:\n\n%3$s\n\nNotice: This might be more than those causing the block; there might have been attempts further back, which already caused a temporary block then, or which were further apart than what is considered for blocking!"
