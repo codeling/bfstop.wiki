@@ -22,6 +22,12 @@ COM_PLUGINS_delay_FIELDSET_LABEL="Delay"
 +BLOCKED_IP_ADDRESS_BODY="Blocked IP Addresss %1$s because there were too many unsuccessful login attempts in a short time on %2$s. These are all the attempts from that address that were recorded:\n\n%3$s\n\nNotice: This might be more than those causing the block; there might have been attempts further back, which already caused a temporary block then, or which were further apart than what is considered for blocking!"
 ```
 
+In the component (com_bfstop)
+administrator\language\[en-GB].com_bfstop.ini
+```
++IPINFO_CAPTION="Information for IP Address %s"
+```
+
 ## Changes 0.9.11 -> 1.0.0beta1
 In the plugin: language/en-GB/en-GB.plg_system_bfstop.sys.ini:
 ```
