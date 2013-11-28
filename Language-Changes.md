@@ -17,6 +17,7 @@ COM_PLUGINS_delay_FIELDSET_LABEL="Delay"
 ```
 
 [en-GB].plg_system_bfstop.ini
+One changed line (the line prefixed with "-" is the old entry, which was replaced by the one with prefix "+"):
 ```
 -BLOCKED_IP_ADDRESS_BODY="Blocked IP Addresss %1$s because there were too many unsuccessful login attempts in a short time on %2$s. These are the attempts:\n\n%3$s"
 +BLOCKED_IP_ADDRESS_BODY="Blocked IP Addresss %1$s because there were too many unsuccessful login attempts in a short time on %2$s. These are all the attempts from that address that were recorded:\n\n%3$s\n\nNotice: This might be more than those causing the block; there might have been attempts further back, which already caused a temporary block then, or which were further apart than what is considered for blocking!"
@@ -24,9 +25,12 @@ COM_PLUGINS_delay_FIELDSET_LABEL="Delay"
 
 In the **component** (com_bfstop):
 
-administrator\language\[en-GB].com_bfstop.ini
+New lines in admlang\[en-GB].com_bfstop.ini
 ```
-+IPINFO_CAPTION="Information for IP Address %s"
+COM_BFSTOP_HEADING_IPINFO="Information for IP Address %s"
+COM_BFSTOP_SUBMENU_WHITELIST="Whitelist"
+COM_BFSTOP_HEADING_WHITELIST="Brute Force Stop: Whitelist"
+COM_BFSTOP_WHITELIST_DELETE_CONFIRM="Are you sure you want to delete the marked IP-Address(es)?"
 ```
 
 ## Changes 0.9.11 -> 1.0.0beta1
