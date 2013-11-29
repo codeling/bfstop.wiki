@@ -1,7 +1,8 @@
-## Changes 1.0.0 -> 1.0.1
-New lines in the **plugin** (bfstop):
+## Changes 1.0.0 -> 1.1.0
 
-[en-GB].plg_system_bfstop.sys.ini
+### In the **plugin** (bfstop):
+
+Added lines in [en-GB].plg_system_bfstop.sys.ini:
 ```
 DELETE_OLD_ENTRIES_LABEL="Delete old entries"
 DELETE_OLD_ENTRIES_DESC="Delete entries older than the number of weeks given in this field (set to 0 to disable deletion of old entries)."
@@ -16,16 +17,15 @@ ADAPTIVE_DELAY_THRSH_MAX_DESC="The threshold at which the adaptive delay reaches
 DELAY_FIELDSET_LABEL="Delay"
 ```
 
-[en-GB].plg_system_bfstop.ini
-One changed line (the line prefixed with "-" is the old entry, which was replaced by the one with prefix "+"):
+Changed line in [en-GB].plg_system_bfstop.ini (the line prefixed with "-" is the old entry, which was replaced by the one with prefix "+"):
 ```
 -BLOCKED_IP_ADDRESS_BODY="Blocked IP Addresss %1$s because there were too many unsuccessful login attempts in a short time on %2$s. These are the attempts:\n\n%3$s"
 +BLOCKED_IP_ADDRESS_BODY="Blocked IP Addresss %1$s because there were too many unsuccessful login attempts in a short time on %2$s. These are all the attempts from that address that were recorded:\n\n%3$s\n\nNotice: This might be more than those causing the block; there might have been attempts further back, which already caused a temporary block then, or which were further apart than what is considered for blocking!"
 ```
 
-In the **component** (com_bfstop):
+### In the **component** (com_bfstop):
 
-New lines in admlang\[en-GB].com_bfstop.ini
+New lines in admlang\[en-GB].com_bfstop.ini:
 ```
 COM_BFSTOP_HEADING_IPINFO="Information for IP Address %s"
 COM_BFSTOP_SUBMENU_WHITELIST="Whitelist"
