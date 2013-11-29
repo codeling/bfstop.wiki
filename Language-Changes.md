@@ -13,7 +13,7 @@ ADAPTIVE_DELAY_THRSH_MIN_LABEL="Minimum threshold"
 ADAPTIVE_DELAY_THRSH_MIN_DESC="The threshold at which the adaptive delay starts to kick in (measured in number of failed logins in the last hour)"
 ADAPTIVE_DELAY_THRSH_MAX_LABEL="Maximum threshold"
 ADAPTIVE_DELAY_THRSH_MAX_DESC="The threshold at which the adaptive delay reaches the maximum delay (measured in number of failed logins in the last hour)"
-COM_PLUGINS_delay_FIELDSET_LABEL="Delay"
+DELAY_FIELDSET_LABEL="Delay"
 ```
 
 [en-GB].plg_system_bfstop.ini
