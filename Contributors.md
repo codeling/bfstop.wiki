@@ -4,3 +4,4 @@
 * Flying_Lolo - Translations to french
 * nouespai - Translations to catalan
 * Raven (ravencrow(at)mail.ru)  - Translations to russian
+* Stefano Buscaglia info(at)binarioetico.org http://www.binarioetico.org - Translations to italian, various fixes
