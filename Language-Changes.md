@@ -7,7 +7,7 @@ Added lines in [en-GB].plg_system_bfstop.sys.ini:
 DELETE_OLD_ENTRIES_LABEL="Delete old entries"
 DELETE_OLD_ENTRIES_DESC="Delete entries older than the number of weeks given in this field (set to 0 to disable deletion of old entries)."
 ADAPTIVE_DELAY_LABEL="Adaptive Delay"
-ADAPTIVE_DELAY_DESC="Adapt delay to the current rate of failed delays. Will increase the delay whenever there is an increased number of logins as a countermeasure for distributed attacks."
+ADAPTIVE_DELAY_DESC="Adapt delay to the current rate of failed logins. Will increase the delay whenever there is an increased number of logins as a countermeasure for distributed attacks."
 ADAPTIVE_DELAY_MAX_LABEL="Maximum delay"
 ADAPTIVE_DELAY_MAX_DESC="The maximum delay for the response on failed login attempts when adaptive delay is turned on"
 ADAPTIVE_DELAY_THRSH_MIN_LABEL="Minimum threshold"
