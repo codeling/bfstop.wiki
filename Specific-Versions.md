@@ -15,6 +15,7 @@ Also note that you will have to manually install both the component and the plug
 
 **Note:** It is recommended to always use the newest _stable release version_, which is available under [Download and Installation](https://github.com/codeling/bfstop/wiki/Download%20and%20Installation). This list is here for reference; some of the old versions are specifically **not recommended for use**, see the hints on each version. If a version doesn't have a hint, that however **doesn't** mean that it doesn't contain any bugs!
 
+* [Brute Force Stop 1.1.0 (pkg_bfstop-1.1.0.zip)](https://github.com/codeling/pkg_bfstop/archive/1.1.0.zip) **Warning:** The bfstop package in version 1.1.0 had an sql problem on a fresh install; only update worked! Use the new 1.1.1 version instead
 * [Brute Force Stop 1.0.0 (pkg_bfstop-1.0.0.zip)](https://github.com/codeling/pkg_bfstop/archive/1.0.0.zip)
 * [Brute Force Stop 1.0.0beta1 (pkg_bfstop-1.0.0beta1.zip)](https://github.com/codeling/pkg_bfstop/archive/1.0.0beta1.zip)
 * [Brute Force Stop 0.9.11 (pkg_bfstop-0.9.11.zip)](https://github.com/codeling/pkg_bfstop/archive/0.9.11.zip) **Warning:** The bfstop plugin in version 0.9.11 does not work with Joomla! version 3.1.4. Do not use it there, you will get a Server Error (see this bug report: https://github.com/codeling/bfstop/issues/39). It works again on Joomla! 3.1.5.
