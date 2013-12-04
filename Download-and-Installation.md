@@ -1,6 +1,6 @@
 You will usually want to use the latest stable package (including the core plugin and a supporting component):
 
-* [Brute Force Stop 1.1.0 (pkg_bfstop-1.1.0.zip)](https://github.com/codeling/pkg_bfstop/raw/master/pkg_bfstop-1.1.0.zip)
+* [Brute Force Stop 1.1.1 (pkg_bfstop-1.1.1.zip)](https://github.com/codeling/pkg_bfstop/raw/master/pkg_bfstop-1.1.1.zip)
 
 In case you are looking for the latest development snapshot, or an older version, see [Specific Versions](Specific Versions)
 
