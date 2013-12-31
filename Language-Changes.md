@@ -1,8 +1,28 @@
 ## Changes 1.1.0/1.1.1 -> 1.2.0
 
-Added lines in [en-GB].plg_system_bfstop.sys.ini:
+In [en-GB].plg_system_bfstop.sys.ini:
+Added lines:
+```
 BLOCK_1WEEK="1 Week"
 BLOCK_30DAYS="30 Days"
+NOTIFICATION_FIELDSET_LABEL="Notification"
+GROUP_NOTIFICATION_ENABLED_LABEL="User group notification"
+GROUP_NOTIFICATION_ENABLED_DESC="If enabled, the whole user group selected below will be notified in case of failed logins/banned IPs"
+USERGROUP_LABEL="User group"
+USERGROUP_DESC="Choose a user group from which to notify every member about failed logins and banned IPs. Probably you will want to create a dedicated group for this, or use a group which holds only your most experienced administrators, like the default 'Super Users' group."
+```
+
+Changed lines:
+```
+EMAIL_ADDRESS_LABEL="Email Address(es)"
+EMAIL_ADDRESS_DESC="Enter the Email Address(es) where you would like to have notifications to be sent. If you want to specify more than one address, separate them     by the semicolon character (;)."
+```
+
+Removed lines:
+```
+EMAIL_SOURCE_LABEL
+EMAIL_SOURCE_DESC
+```
 
 ## Changes 1.0.0 -> 1.1.0
 
