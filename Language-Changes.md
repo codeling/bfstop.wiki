@@ -18,6 +18,12 @@ EMAIL_ADDRESS_LABEL="Email Address(es)"
 EMAIL_ADDRESS_DESC="Enter the Email Address(es) where you would like to have notifications to be sent. If you want to specify more than one address, separate them by the semicolon character (;)."
 ```
 
+In the component, file admlang/[en-GB]/{en-GB].com_bfstop.ini
+Changed line:
+```
+TEST_NOTIFICATION_FAILED="Sending the test notification failed! Please check your eMail configuration in the Joomla! configuration; also check that you have entered a (correct) email address and/or have chosen a user or group in the plugin configuration."
+```
+
 Removed lines:
 ```
 EMAIL_SOURCE_LABEL
