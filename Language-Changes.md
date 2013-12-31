@@ -1,3 +1,9 @@
+## Changes 1.1.0/1.1.1 -> 1.2.0
+
+Added lines in [en-GB].plg_system_bfstop.sys.ini:
+BLOCK_1WEEK="1 Week"
+BLOCK_30DAYS="30 Days"
+
 ## Changes 1.0.0 -> 1.1.0
 
 ### In the **plugin** (bfstop):
