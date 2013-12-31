@@ -1,6 +1,7 @@
 ## Changes 1.1.0/1.1.1 -> 1.2.0
 
 In [en-GB].plg_system_bfstop.sys.ini:
+
 Added lines:
 ```
 BLOCK_1WEEK="1 Week"
@@ -19,12 +20,12 @@ EMAIL_ADDRESS_DESC="Enter the Email Address(es) where you would like to have not
 ```
 
 In the component, file admlang/[en-GB]/{en-GB].com_bfstop.ini
-Changed line:
+Changed line (to reflect the fact that mostly missing to select a user or a group or specifying an email addresses in the plugin settings would make sending fail):
 ```
 TEST_NOTIFICATION_FAILED="Sending the test notification failed! Please check your eMail configuration in the Joomla! configuration; also check that you have entered a (correct) email address and/or have chosen a user or group in the plugin configuration."
 ```
 
-Removed lines:
+Removed lines (should already be done for all languages):
 ```
 EMAIL_SOURCE_LABEL
 EMAIL_SOURCE_DESC
