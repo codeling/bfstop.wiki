@@ -9,7 +9,7 @@ NOTIFICATION_FIELDSET_LABEL="Notification"
 GROUP_NOTIFICATION_ENABLED_LABEL="User group notification"
 GROUP_NOTIFICATION_ENABLED_DESC="If enabled, the whole user group selected below will be notified in case of failed logins/banned IPs"
 USERGROUP_LABEL="User group"
-USERGROUP_DESC="Choose a user group from which to notify every member about failed logins and banned IPs. Probably you will want to create a dedicated group for this, or use a group which holds only your most experienced administrators, like the default 'Super Users' group."
+USERGROUP_DESC="Choose a user group from which to notify every member about failed logins and banned IPs (if activated above). Probably you will want to create a dedicated group for this, or use a group which holds only your most experienced administrators, like the default 'Super Users' group."
 ```
 
 Changed lines:
