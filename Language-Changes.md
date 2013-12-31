@@ -12,10 +12,10 @@ USERGROUP_LABEL="User group"
 USERGROUP_DESC="Choose a user group from which to notify every member about failed logins and banned IPs (if activated above). Probably you will want to create a dedicated group for this, or use a group which holds only your most experienced administrators, like the default 'Super Users' group."
 ```
 
-Changed lines:
+Changed lines (adapted to reflect that now multiple addresses can be entered):
 ```
 EMAIL_ADDRESS_LABEL="Email Address(es)"
-EMAIL_ADDRESS_DESC="Enter the Email Address(es) where you would like to have notifications to be sent. If you want to specify more than one address, separate them     by the semicolon character (;)."
+EMAIL_ADDRESS_DESC="Enter the Email Address(es) where you would like to have notifications to be sent. If you want to specify more than one address, separate them by the semicolon character (;)."
 ```
 
 Removed lines:
