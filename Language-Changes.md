@@ -1,6 +1,6 @@
 ## Changes 1.1.0/1.1.1 -> 1.2.0
 
-In [en-GB].plg_system_bfstop.sys.ini:
+**In the plugin (bfstop), file [en-GB].plg_system_bfstop.sys.ini:**
 
 Added lines:
 ```
@@ -18,8 +18,8 @@ Changed lines (adapted to reflect that now multiple addresses can be entered):
 EMAIL_ADDRESS_LABEL="Email Address(es)"
 EMAIL_ADDRESS_DESC="Enter the Email Address(es) where you would like to have notifications to be sent. If you want to specify more than one address, separate them by the semicolon character (;)."
 ```
+**In the component (com_bfstop), file admlang/[en-GB]/{en-GB].com_bfstop.ini**
 
-In the component, file admlang/[en-GB]/{en-GB].com_bfstop.ini
 Changed line (to reflect the fact that mostly missing to select a user or a group or specifying an email addresses in the plugin settings would make sending fail):
 ```
 TEST_NOTIFICATION_FAILED="Sending the test notification failed! Please check your eMail configuration in the Joomla! configuration; also check that you have entered a (correct) email address and/or have chosen a user or group in the plugin configuration."
