@@ -1,4 +1,21 @@
-## Changes 1.1.0/1.1.1 -> 1.2.0
+## Changes 1.2.0beta1 -> 1.2.0
+** In the component (com_bfstop), file admlang/[en-GB]/{en-GB].com_bfstop.ini:**
+
+Removed lines (done for all languages already):
+```
+COM_BFSTOP_DESC_IPADDRESS="The IP address to be blocked"
+COM_BFSTOP_DESC_CRDATE="The start date/time of blocking"
+```
+
+Added lines (distinguish between blocked/whitelisted IP address/date, and add hint on how to specify a subnet):
+```
+COM_BFSTOP_DESC_BLOCK_IPADDRESS="The IP address (or subnet) to be blocked. Subnets are specified in CIDR suffix notation, i.e. in the form <subnet address>/<mask bits>, e.g. '192.168.0.0/24'. Be careful when entering a subnet, so not to block your own IP!"
+COM_BFSTOP_DESC_BLOCK_CRDATE="The start date/time of blocking"
+COM_BFSTOP_DESC_WHITELIST_IPADDRESS="The IP address (or subnet) for which the access to this site shall always be allowed (this disables all blocks or checks done by the plugin). Subnets are specified in CIDR suffix notation, i.e. in the form <subnet address>/<mask bits>, e.g. '192.168.0.0/24'"
+COM_BFSTOP_DESC_WHITELIST_CRDATE="The start date/time of whitelisting. Currently unused."
+```
+
+## Changes 1.1.0/1.1.1 -> 1.2.0beta1
 
 **In the plugin (bfstop), file [en-GB].plg_system_bfstop.sys.ini:**
 
