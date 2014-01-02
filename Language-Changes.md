@@ -1,5 +1,5 @@
 ## Changes 1.2.0beta1 -> 1.2.0
-** In the component (com_bfstop), file admlang/[en-GB]/{en-GB].com_bfstop.ini:**
+**In the component (com_bfstop), file admlang/[en-GB]/{en-GB].com_bfstop.ini:**
 
 Removed lines (done for all languages already):
 ```
