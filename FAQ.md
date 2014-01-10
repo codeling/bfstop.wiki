@@ -19,6 +19,7 @@ If you find that something is wrong which you don't think you can do anything ab
  * Under "Advanced settings", set "Logging" to "Detailed information"
 * In versions prior to 0.9.11:
  * Under "Advanced settings", set "Logging" to "enabled".
+
 The log file is named "plg_system_bfstop.log.php", and resides in the configured Joomla! log directory. Note that the file only exists if there already were some log entries.
 
 ### How do I find out what has changed in a new version?
