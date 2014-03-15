@@ -1,5 +1,25 @@
+## Changes 1.2.0 -> 1.3.0beta1
+** In the plugin (bfstop)**
+
+File language/[en-GB]/[en-GB].plg_system_bfstop.ini, added lines:
+```
+PASSWORD_RESET_RECOMMENDED="It was noticed that one or more of your login attempts have recently failed. When trying again, you will soon be blocked. It is therefore recommended that you use the <a href="%1$s">functionality to reset your password</a>!"
+BLOCKED_CLIENT_IP="Your IP address is: %s."
+```
+
+File language/[en-GB]/[en-GB].plg_system_bfstop.sys.ini, added lines:
+```
+NOTIFY_USE_PASSWORD_REMINDER_LABEL="Password reset reminder"
+NOTIFY_USE_PASSWORD_REMINDER_DESC="Whether and when to show a reminder about using the password reminder functionality on a failed login"
+REMINDER_NOTIFY_ALWAYS="Always"
+REMINDER_NOTIFY_1LEFT="When 1 attempt left"
+REMINDER_NOTIFY_2LEFT="When 2 attempts left"
+BLOCKED_MSG_SHOWIP_LABEL="Show IP"
+BLOCKED_MSG_SHOWIP_DESC="When blocked, show the user his IP address (as perceived by the server)"
+```
+
 ## Changes 1.2.0beta1 -> 1.2.0
-**In the component (com_bfstop), file admlang/[en-GB]/{en-GB].com_bfstop.ini:**
+**In the component (com_bfstop), file admlang/[en-GB]/[en-GB].com_bfstop.ini:**
 
 Removed lines (done for all languages already):
 ```
