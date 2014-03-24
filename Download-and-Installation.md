@@ -1,7 +1,7 @@
 You will usually want to use the latest stable package (including the core plugin and a supporting component):
 * [Brute Force Stop 1.3.0 (pkg_bfstop.zip)](https://github.com/codeling/pkg_bfstop/raw/1.3.0/pkg_bfstop.zip)
 
-  **Notice**: If you had a previous version of bfstop installed, and had configured a single user to receive notifications, you will have to go into the plugin configuration again after the upgrade to 1.2.0, and select that user, as the configuration name had to be changed)
+  **Notice**: If you had versions prior to 1.2.0 of bfstop installed, and had configured a single user to receive notifications, you will have to go into the plugin configuration again after the upgrade to a version >= 1.2.0, and select that user, as the configuration name had to be changed).
 
 In case you are looking for the latest development snapshot, or an older version, see [Specific Versions](Specific Versions)
 
