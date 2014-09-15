@@ -11,10 +11,13 @@ get back into your Joomla installation:
   To disable bfstop altogether:
   * Navigate to the table `#__extensions` (where #__ again needs to be adapted to your database prefix).
     Locate the entry with name='plg_system_bfstop' and set 'enabled' for this entry to 0.
+
 * Alternatively, if you have FTP access to the server running Joomla!, you can
   also move the file "bfstop.php" in the folder "plugins/system/bfstop/bfstop.php" to another
   location, e.g. to "plugins/system/bfstop/bfstop.php.bak". Note that this will disable the whole
-  plugin, though! You can then go to the backend, go to the list of blocked IP addresses (Components -> Brute Force Stop Administration), and unblock yours. Then it's safe to move the bfstop.php file back to its old location.
+  plugin, though! You can then go to the backend, go to the list of blocked IP addresses
+  (Components -> Brute Force Stop Administration), and unblock yours.
+  Then it's safe to move the bfstop.php file back to its old location.
 
 ### What can I do if something doesn't work as expected?
 It is always worth to take a look at your webserver and php logfile first; if there's nothing there, enable logging on plugin side (see "How do I turn on logging?", below); repeat the process which leads to the unexpected behavior, and see if something meaningful turns up in the logfile; possibly you can then already resolve the problem yourself.
