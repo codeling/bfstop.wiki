@@ -7,6 +7,7 @@ get back into your Joomla installation:
     there, delete the entry with your IP address.
   * Or go to the table `#__bfstop_whitelist` and add an entry for your IP there (an entry in the whitelist
     will override any active block)
+
   To disable bfstop altogether:
   * Navigate to the table `#__extensions` (where #__ again needs to be adapted to your database prefix).
     Locate the entry with name='plg_system_bfstop' and set 'enabled' for this entry to 0.
