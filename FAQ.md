@@ -3,7 +3,8 @@ In case you have locked yourself out of your own installation, you have two alte
 get back into your Joomla installation:
 * If you have access to the database behind Joomla (e.g. via phpmyadmin), then you can go to
   the table `#__bfstop_bannedip` (where #_ must be replaced by your database prefix); delete the
-  entry with your IP address.
+  entry with your IP address; or go to the table `#__bfstop_whitelist` and add an entry for your IP there
+  (an entry in the whitelist will override any active block)
 * Alternatively, if you have FTP access to the server running Joomla!, you can
   also move the file "bfstop.php" in the folder "plugins/system/bfstop/bfstop.php" to another
   location, e.g. to "plugins/system/bfstop/bfstop.php.bak". Note that this will disable the whole
