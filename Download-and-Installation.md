@@ -1,3 +1,5 @@
+BFStop requires Joomla >= 2.5.7 to run.
+
 You will usually want to use the latest stable package (including the core plugin and a supporting component):
 * [Brute Force Stop 1.3.0 (pkg_bfstop.zip)](https://github.com/codeling/pkg_bfstop/raw/1.3.0/pkg_bfstop.zip)
 
