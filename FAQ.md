@@ -44,3 +44,7 @@ Second, make sure you have configured a recipient for the notifications (current
 * You have selected user group with at least one member
 
 When that is done, you can test the notification in the "Brute Force Stop Administration" Component under "Settings". On the upper right there is a button to test the current notification settings. It will report any issues it encounters during sending in the messages box. If something after the immediate sending goes wrong, you might have to check your inbox for return messages. Also make sure to [check the logs](https://github.com/codeling/bfstop/wiki/FAQ#how-do-i-turn-on-logging).
+
+### Is there a BFStop version for Joomla! 1.5?
+Short answer: No there isn't.
+Long answer: bfstop development started when Joomla 2.5 was the lowest supported version. There were extensive API changes between 1.5 and 2.5, so there would probably be many changes required to get it running on 1.5 (though I haven't tried, as I have no 1.5 installation anymore). Since the official support for Joomla 1.5 has stopped as of 2012 as far as I know, there are no plans on my side to backport it to older versions than 2.5. Due to possible security issues not being adressed in such old versions, I highly recommend to update to a more recent and still supported version of Joomla! In case you are bound to 1.5 for some reasons, feel free to use the existing code to create a fork for Joomla! 1.5.
