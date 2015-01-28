@@ -20,8 +20,8 @@ get back into your Joomla installation:
   Then it's safe to move the bfstop.php file back to its old location.
 
 ### What can I do if something doesn't work as expected?
-It is always worth to take a look at your webserver and php logfile first; if there's nothing there, enable logging on plugin side (see "How do I turn on logging?", below); repeat the process which leads to the unexpected behavior, and see if something meaningful turns up in the logfile; possibly you can then already resolve the problem yourself.
-If you find that something is wrong which you don't think you can do anything about, and which is an error in bfstop, then create an issue here: https://github.com/codeling/bfstop/issues
+It is always worth to take a look at your webserver and php logfile first; if there's nothing there, enable logging on plugin side (see [How do I turn on logging?](https://github.com/codeling/bfstop/wiki/FAQ#how-do-i-turn-on-logging) ); repeat the process which leads to the unexpected behavior, and see if something meaningful turns up in the logfile; possibly you can then already resolve the problem yourself.
+If you find that something is wrong which you don't think you can do anything about, and which is an error in bfstop, then create an issue here: https://github.com/codeling/bfstop/issues.
 
 ### How do I turn on logging?
 * Go to the bfstop configuration (Extensions -> Plugins -> "System - Brute Force Stop")
