@@ -1,6 +1,6 @@
-**Notice:** github recently changed its zipping policy; now zip files of a project include a folder at the root of the zip file, named <projectname>-<version>. Such zip files are not compatible with the Joomla installer. The versions linked to on this page are such files. So you will not be able to directly any such version. Either extract them, and repackage only the content of the contained folder (without the folder itself), or use the extracted folder as source for the installation in Joomla.
+**Notice:** github recently changed its zipping policy; now zip files of a project include a folder at the root of the zip file, named <projectname>-<version>. Such zip files are not compatible with the Joomla installer. The versions linked to on this page are such files. So you will not be able to directly install any such version. Either extract them, and repackage only the content of the contained folder (without the folder itself), or use the extracted folder as source for the installation in Joomla.
 
-As a general note, **use all of these versions with extreme caution, and only if you have special reason not to use that latest version**!
+As a general note, **use all of the versions mentioned on this page with extreme caution, and only if you have special reason not to use that [latest version](https://github.com/codeling/bfstop/wiki/Download%20and%20Installation)**!
 
 ## Latest development snapshot
 
@@ -8,14 +8,14 @@ If you feel like experimenting with the latest snapshot:
 * [current plugin snapshot](https://github.com/codeling/bfstop/archive/master.zip)
 * [current component snapshot](https://github.com/codeling/com_bfstop/archive/master.zip)
 
-**Note:** These versions linked to above will usually contain work in progress; it's **absolutely not recommendable** to use these versions in a productive environment! Additionally, there might be inconsistent versions in between the "official releases", so that for example the upgrade mechanism might not fully work as expected when continuously upgrading with this latest snapshot.
+**Note:** The versions linked to above will usually contain work in progress; it's **absolutely not recommendable** to use these versions in a productive environment! Additionally, there might be inconsistent versions in between the "official releases", so that for example the upgrade mechanism might not fully work as expected when continuously upgrading with this latest snapshot.
 Also note that you will have to manually install both the component and the plugin manually (the package repository (https://github.com/codeling/pkg_bfstop) is only upgraded with new "stable" versions)!
 
 ## Old versions
 
-**Note:** It is recommended to always use the newest _stable release version_, which is available under [Download and Installation](https://github.com/codeling/bfstop/wiki/Download%20and%20Installation). This list is here for reference; some of the old versions are specifically **not recommended for use**, see the hints on each version. If a version doesn't have a hint, that however **doesn't** mean that it doesn't contain any bugs!
+**Note:** It is recommended to always use the newest _stable release version_, which is available under [Download and Installation](https://github.com/codeling/bfstop/wiki/Download%20and%20Installation). This list is here for reference; some of the old versions are specifically **not recommended for use**, see the hints on each version. If a version doesn't have a hint, it **does not** mean that it doesn't contain any bugs!
 
-Also, the packages available here are not directly installable in Joomla (see not on top).
+Also, the packages available here are not directly installable in Joomla (see note on top).
 
 * [Brute Force Stop 1.1.1 (pkg_bfstop-1.1.1.zip)](https://github.com/codeling/pkg_bfstop/archive/1.1.1.zip) 
 * [Brute Force Stop 1.1.0 (pkg_bfstop-1.1.0.zip)](https://github.com/codeling/pkg_bfstop/archive/1.1.0.zip) **Warning:** The bfstop package in version 1.1.0 had an sql problem on a fresh install; only update worked! Use the new 1.1.1 version instead
