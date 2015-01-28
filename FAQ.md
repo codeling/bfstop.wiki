@@ -34,3 +34,13 @@ The log file is named "plg_system_bfstop.log.php", and resides in the configured
 
 ### How do I find out what has changed in a new version?
 Check the Changelog: https://github.com/codeling/bfstop/blob/master/CHANGELOG
+
+### What can I do if I don't get any notifications / email sending fails?
+BFStop uses the Joomla! mail configuration. So, first make sure you have configured it correctly. To do so, in your backend, go to "Global Configuration->Server", and verify that everything there is set up correctly, e.g. that your mail server details are entered. See the [Joomla Documentation](https://docs.joomla.org/J3.x:Global_configuration#.E2.80.9CMail_Settings.E2.80.9D_Group) for details on that.
+Second, make sure you have configured a recipient for the notifications (currently configured in the plugin configuration). Make sure that at least one of the following applies:
+
+* You have entered a valid email address in the respective input field
+* You have selected a user
+* You have selected user group with at least one member
+
+When that is done, you can test the notification in the "Brute Force Stop Administration" Component under "Settings". On the upper right there is a button to test the current notification settings. It will report any issues it encounters during sending in the messages box. If something after the immediate sending goes wrong, you might have to check your inbox for return messages. Also make sure to [check the logs]().
