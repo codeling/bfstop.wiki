@@ -1,6 +1,6 @@
 **Notice:** github recently changed its zipping policy; now zip files of a project include a folder at the root of the zip file, named <projectname>-<version>. Such zip files are not compatible with the Joomla installer. The versions linked to on this page are such files. So you will not be able to directly install any such version. Either extract them, and repackage only the content of the contained folder (without the folder itself), or use the extracted folder as source for the installation in Joomla.
 
-As a general note, **use all of the versions mentioned on this page with extreme caution, and only if you have special reason not to use that [latest version](https://github.com/codeling/bfstop/wiki/Download%20and%20Installation)**!
+As a general note, **use all of the versions mentioned on this page with extreme caution, and only if you have special reason not to use the [latest version](https://github.com/codeling/bfstop/wiki/Download%20and%20Installation)**!
 
 ## Latest development snapshot
 
