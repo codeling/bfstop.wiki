@@ -43,4 +43,4 @@ Second, make sure you have configured a recipient for the notifications (current
 * You have selected a user
 * You have selected user group with at least one member
 
-When that is done, you can test the notification in the "Brute Force Stop Administration" Component under "Settings". On the upper right there is a button to test the current notification settings. It will report any issues it encounters during sending in the messages box. If something after the immediate sending goes wrong, you might have to check your inbox for return messages. Also make sure to [check the logs]().
+When that is done, you can test the notification in the "Brute Force Stop Administration" Component under "Settings". On the upper right there is a button to test the current notification settings. It will report any issues it encounters during sending in the messages box. If something after the immediate sending goes wrong, you might have to check your inbox for return messages. Also make sure to [check the logs](https://github.com/codeling/bfstop/wiki/FAQ#how-do-i-turn-on-logging).
