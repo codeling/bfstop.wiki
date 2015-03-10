@@ -10,3 +10,9 @@ The best practice is to rename the admin user anyway - so in addition to a separ
 * A suggestion which has come up two times already (https://github.com/codeling/bfstop/issues/68 and https://github.com/codeling/bfstop/issues/24) is **automatic whitelisting**. The idea is that the IP of every user logging in with correct credentials will get whitelisted. At the moment the original author has security concerns against implementing this feature (see those two linked issues for details). If anybody can come up with a secure but easy way of implementing such a thing, it might help to improve the user experience for legitimate site users.
 
 * As elaborated here: https://github.com/codeling/bfstop/issues/68, one way to improve the overall experience might be to have **an adaptive number of allowed logins**. If a failed login is perceived as an attack, subsequent attacks should be blocked with higher probability than if an attempt is perceived as an authentication attempt of a legitimate user. The remaining challenge is to come up with some policy to determine a probability by which the current attempt is an attack or a legitimate attempt to login; and then, depending on this probability, to adapt the number of allowed login attempts accordingly.
+
+Some ideas from Marcel Waldvogel, Jürgen Kollek (2014): SIEGE: Service-Independent Enterprise-GradE protection against password scans. In: DFN-Mitteilungen, (87), pp. 40–46, 2014, ISSN: 0177-6894.
+
+* Extension of blocking to IP ranges (subnets)
+* Decrease number of attempts (also see above and https://github.com/codeling/bfstop/issues/68) if password is well-known (i.e. from dictionary).
+* (checking whether actual password is similar)
