@@ -53,3 +53,7 @@ Long answer: bfstop development started when Joomla 2.5 was the lowest supported
 ### How do I configure Community Builder to work together with BFStop
 
 See https://github.com/codeling/bfstop/issues/72
+
+### How can I donate to support bfstop?
+
+In case you want to support the development and maintenance of bfstop, you can [support it through BitCoin (preferred) and PayPal](https://bfstop.bfroehler.info#donations).
