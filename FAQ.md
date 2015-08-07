@@ -56,4 +56,4 @@ See https://github.com/codeling/bfstop/issues/72
 
 ### How can I donate to support bfstop?
 
-In case you want to support the development and maintenance of bfstop, you can [support it through BitCoin (preferred) and PayPal](https://bfstop.bfroehler.info#donations).
+I develop bfstop in my spare time. In case you find it useful for your business or private projects, and want to support the development and maintenance of bfstop, I would be very grateful if you you [support it through BitCoin or PayPal](https://bfstop.bfroehler.info#donations). Any amount is very welcome! In case you can't spend the money, I would also be very happy about feedback in [bfstop's Joomla! Extensions Directory entry](http://extensions.joomla.org/extensions/extension/access-a-security/site-security/brute-force-stop) or, preferred in case it is a bug or feature request, in the [issues section here on github](https://github.com/codeling/bfstop/issues).
