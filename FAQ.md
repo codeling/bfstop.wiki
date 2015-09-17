@@ -45,6 +45,16 @@ Second, make sure you have configured a recipient for the notifications (current
 
 When that is done, you can test the notification in the "Brute Force Stop Administration" Component under "Settings". On the upper right there is a button to test the current notification settings. It will report any issues it encounters during sending in the messages box. If something after the immediate sending goes wrong, you might have to check your inbox for return messages. Also make sure to [check the logs](https://github.com/codeling/bfstop/wiki/FAQ#how-do-i-turn-on-logging).
 
+### Why don't I see the password from the attempted login?
+Such a feature has been previously requested; and in a pre-release version this was also included.
+
+However, the Joomla Security experts, considers this a possible information disclosure problem,
+as was reported for the Login Failed Log extension, see here: http://docs.joomla.org/Vulnerable_Extensions_List#Login_Failed_Log.
+
+Therefore, there is a low probability that I will implement this. Under some special circumstances (when you want to do some statistics about used passwords in attacks, I guess?) this might be useful; but for the general usecase it is not needed. Should you feel that this is a must-have, please report it at the issue tracker: https://github.com/codeling/bfstop/issues
+
+Or even better, if you're into development yourself, create a pull request for that feature! In the latter case, make sure the feature can be disabled and is disabled by default (to avoid said information disclosure). You'd be listed as contributor here in the wiki and on the joomla extensions directory page!
+
 ### Is there a BFStop version for Joomla! 1.5?
 Short answer: No there isn't, and I will not provide one.
 
