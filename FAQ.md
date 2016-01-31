@@ -45,6 +45,11 @@ Second, make sure you have configured a recipient for the notifications (current
 
 When that is done, you can test the notification in the "Brute Force Stop Administration" Component under "Settings". On the upper right there is a button to test the current notification settings. It will report any issues it encounters during sending in the messages box. If something after the immediate sending goes wrong, you might have to check your inbox for return messages. Also make sure to [check the logs](https://github.com/codeling/bfstop/wiki/FAQ#how-do-i-turn-on-logging).
 
+### Can I block/whitelist a subnet / IP range?
+Yes, specifying ranges is possible, both in the whitelist and in the blocked list. The tooltip on hovering over the address input caption shows some information on how to do that. You basically have to enter the subnet in [CIDR suffix notation](https://en.wikipedia.org/wiki/Classless_Inter-Domain_Routing), e.g.
+"10.1.0.0/16"
+which will block all IP addresses in the range 10.1.0.0 - 10.1.255.255
+
 ### Why don't I see the password from the attempted login?
 Such a feature has been previously requested; and in a pre-release version this was also included.
 
