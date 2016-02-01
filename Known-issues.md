@@ -1,3 +1,5 @@
+* Does not seem to work with Cloudflare. Users have reported that when using the cloudflare service for your site, the plugin somehow will not block properly. Any hints regarding this are highly welcome!
+
 * Unknown support status for databases other than MySQL. Plugin was only tested with a MySQL database, could fail miserably with other systems (concerns Joomla 3.0 only as far as I know, J <2.5 only supports MySQL as far as I know, J3.0 supports Postgres and MS SQL - will do tests for one of the next versions...).
 
 * Between version 1.1.1 and 1.2.0 the notification configuration settings changed; if a single user was configured to be notified before, with an update to 1.2.0, the configuration will result in no notifications being sent out anymore; the notification has to be configured again (see also Hint on [download page](https://github.com/codeling/bfstop/wiki/Download-and-Installation)
