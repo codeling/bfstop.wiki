@@ -1,4 +1,4 @@
-# Adaptive Delay
+## Adaptive Delay
 
 This feature is intended to be a measure against distributed attacks, it is accessible through the "Delay" configuration page.
 
