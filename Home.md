@@ -14,6 +14,7 @@ It can also send out notifications for each or a limited number of failed login 
 ### More Details
 
 * [Frequently asked questions (FAQ)](wiki/FAQ)
+* [Feature Descriptions]
 * [Contributors](wiki/Contributors)
 * [Known Issues](wiki/Known Issues)
 * [Planned Features](wiki/Planned Features)
