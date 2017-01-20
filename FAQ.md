@@ -1,6 +1,15 @@
 ### What can I do in case I have locked myself out?
-In case you have locked yourself out of your own installation, you have two alternatives to
-get back into your Joomla installation:
+In case that for some reason you have locked yourself out of your own installation, the way to unblock yourself depends on whether you have .htaccess blocking enabled or not.
+If you don't know about .htaccess blocking, you probably have it disabled (it's disabled by default).
+
+If you .htaccess blocking enabled:
+* You need FTP access to the server running Joomla! or another form of accessing the files on your Joomla! installation folder (e.g. ssh).
+* Go to the root Joomla! folder, identify the .htaccess file
+* If you have only FTP access, download the file; otherwise (e.g. via ssh) you can directly edit the file
+* Open the file in an editor, find your IP address between the `# BEGIN Brute Force Stop Blocks` and the `# END Brute Force Stop Blocks` (prefixed with "deny from "), and remove the line.
+* If you have FTP access, you will have to re-upload the file
+
+If you are using database blocking (the default), you have two alternatives to get back into your Joomla installation:
 * If you have access to the database behind Joomla (e.g. via phpmyadmin), then you have several options:
   To specifically remove the block on your IP address:
   * Either go to the table `#__bfstop_bannedip` (where #_ must be replaced by your database prefix);
