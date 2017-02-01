@@ -55,15 +55,16 @@ Second, make sure you have configured a recipient for the notifications (current
 When that is done, you can test the notification in the "Brute Force Stop Administration" Component under "Settings". On the upper right there is a button to test the current notification settings. It will report any issues it encounters during sending in the messages box. If something after the immediate sending goes wrong, you might have to check your inbox for return messages. Also make sure to [check the logs](https://github.com/codeling/bfstop/wiki/FAQ#how-do-i-turn-on-logging).
 
 ### Can I block/whitelist a subnet / IP range (can I block IP addresses by "wildcard")?
-Yes, specifying ranges is possible, both in the whitelist and in the blocked list. The tooltip on hovering over the address input caption shows some information on how to do that. You have to enter the subnet /  in [CIDR suffix notation](https://en.wikipedia.org/wiki/Classless_Inter-Domain_Routing).
+Yes, specifying ranges is possible, both in the whitelist and in the blocked list. The tooltip on hovering over the address input caption shows some information on how to do that. You have to enter the subnet in [CIDR suffix notation](https://en.wikipedia.org/wiki/Classless_Inter-Domain_Routing).
 You enter an IP address, and after it, you enter a slash and the number of bits that need to match the given IP address.
+
 Some Examples:
-If you enter "10.1.0.0/16" in the IP address field, it will block all IP addresses in the range 10.1.0.0 to 10.1.255.255 (this would be equivalent to a "wildcard" block of 10.1.*).
-If you enter "192.168.0.0/24", it will block IP addresses in the range 192.168.0.0 to 192.168.0.255 ("wildcard" equivalent would be "192.168.0.*).
-Make sure you know what you are doing so not to block yourself with a too generic range! Please cconsult for example the above linked article for more details.
+* If you enter "10.1.0.0/16" in the IP address field, it will block all IP addresses in the range 10.1.0.0 to 10.1.255.255 (this would be equivalent to a "wildcard" block of 10.1.*).
+* If you enter "192.168.0.0/24", it will block IP addresses in the range 192.168.0.0 to 192.168.0.255 ("wildcard" equivalent would be "192.168.0.*).
 
-'''Note:''' At this point, IPv6 ranges / CIDR suffixes are not supported yet, you will not be prevented to enter such entries, but they will simply be ignored. Their handling will be implemented in version 1.5.0
+When blocking such IP ranges, make sure you know what you are doing, so that you don't block yourself with a too generic range! Please cconsult for example the above linked article for more details.
 
+**Note:** At this point, IPv6 ranges / CIDR suffixes are not supported yet, you will not be prevented to enter such entries, but they will simply be ignored. Their handling will be implemented in version 1.5.0
 
 ### Why don't I see the password from the attempted login?
 Such a feature has been previously requested; and in a pre-release version this was also included.
