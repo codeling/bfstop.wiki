@@ -1,6 +1,6 @@
 If you can't wait to get started using the plugin:
-* [Download and Installation](wiki/Download and Installation)
-* [Configuration](wiki/Configuration)
+* [[Download and Installation]]
+* [[Configuration]]
 
 ### What is it / What does it do?
 
@@ -13,9 +13,9 @@ It can also send out notifications for each or a limited number of failed login 
 
 ### More Details
 
-* [Frequently asked questions (FAQ)](wiki/FAQ)
-* [Feature Descriptions](wiki/Feature Descriptions)
-* [Contributors](wiki/Contributors)
-* [Known Issues](wiki/Known Issues)
-* [Planned Features](wiki/Planned Features)
-* [Roadmap](wiki/Roadmap)
+* [Frequently asked questions (FAQ)](FAQ)
+* [[Feature Descriptions]]
+* [[Contributors]]
+* [[Known Issues]]
+* [[Planned Features]]
+* [[Roadmap]]
