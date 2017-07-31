@@ -2,8 +2,8 @@
 In case that for some reason you have locked yourself out of your own installation, the way to unblock yourself depends on whether you have .htaccess blocking enabled or not.
 If you don't know about .htaccess blocking, you probably have it disabled (it's disabled by default).
 
-If you are using database blocking (the default), you have two alternatives to get back into your Joomla installation:
-* If you have access to the database behind Joomla (e.g. via phpmyadmin), then you have several options:
+If you are using database blocking (the default), you have two alternatives to get back into your Joomla! installation:
+* If you have access to the database behind Joomla! (e.g. via phpmyadmin), then you have several options:
   To specifically remove the block on your IP address:
   * Either go to the table `#__bfstop_bannedip` (where #_ must be replaced by your database prefix);
     there, delete the entry with your IP address.
@@ -45,7 +45,7 @@ The log file is named "plg_system_bfstop.log.php", and resides in the configured
 Check the Changelog: https://github.com/codeling/bfstop/blob/master/CHANGELOG
 
 ### What can I do if I don't get any notifications / email sending fails?
-BFStop uses the Joomla! mail configuration. So, first make sure you have configured it correctly. To do so, in your backend, go to "Global Configuration->Server", and verify that everything there is set up correctly, e.g. that your mail server details are entered. See the [Joomla Documentation](https://docs.joomla.org/J3.x:Global_configuration#.E2.80.9CMail_Settings.E2.80.9D_Group) for details on that.
+BFStop uses the Joomla! mail configuration. So, first make sure you have configured it correctly. To do so, in your backend, go to "Global Configuration->Server", and verify that everything there is set up correctly, e.g. that your mail server details are entered. See the [Joomla! Documentation](https://docs.joomla.org/J3.x:Global_configuration#.E2.80.9CMail_Settings.E2.80.9D_Group) for details on that.
 Second, make sure you have configured a recipient for the notifications (currently configured in the plugin configuration). Make sure that at least one of the following applies:
 
 * You have entered a valid email address in the respective input field
@@ -69,17 +69,17 @@ When blocking such IP ranges, make sure you know what you are doing, so that you
 ### Why don't I see the password from the attempted login?
 Such a feature has been previously requested; and in a pre-release version this was also included.
 
-However, the Joomla Security experts, considers this a possible information disclosure problem,
+However, the Joomla! Security experts considers this a possible information disclosure problem,
 as was reported for the Login Failed Log extension, see here: http://docs.joomla.org/Vulnerable_Extensions_List#Login_Failed_Log.
 
 Therefore, there is a low probability that I will implement this. Under some special circumstances (when you want to do some statistics about used passwords in attacks, I guess?) this might be useful; but for the general usecase it is not needed. Should you feel that this is a must-have, please report it at the issue tracker: https://github.com/codeling/bfstop/issues
 
-Or even better, if you're into development yourself, create a pull request for that feature! In the latter case, make sure the feature can be disabled and is disabled by default (to avoid said information disclosure). You'd be listed as contributor here in the wiki and on the joomla extensions directory page!
+Or even better, if you're into development yourself, create a pull request for that feature! In the latter case, make sure the feature can be disabled and is disabled by default (to avoid said information disclosure). You'd be listed as contributor here in the wiki and on the Joomla! extensions directory page!
 
 ### Is there a BFStop version for Joomla! 1.5?
 Short answer: No there isn't, and I will not provide one.
 
-Long answer: bfstop development started when Joomla 2.5 was the lowest supported version. There were extensive API changes between 1.5 and 2.5, so there would probably be many changes required to get it running on 1.5 (though I haven't tried, as I have no 1.5 installation anymore). Since the official support for Joomla 1.5 has stopped as of 2012 as far as I know, there are no plans on my side to backport it to older versions than 2.5. Due to possible security issues not being adressed in such old versions, I highly recommend to update to a more recent and still supported version of Joomla! In case you are bound to 1.5 for some reasons, feel free to use the existing code to create a fork for Joomla! 1.5.
+Long answer: bfstop development started when Joomla! 2.5 was the lowest supported version. There were extensive API changes between 1.5 and 2.5, so there would probably be many changes required to get it running on 1.5 (though I haven't tried, as I have no 1.5 installation anymore). Since the official support for Joomla! 1.5 has stopped as of 2012 as far as I know, there are no plans on my side to backport it to older versions than 2.5. Due to possible security issues not being adressed in such old versions, I highly recommend to update to a more recent and still supported version of Joomla! In case you are bound to 1.5 for some reasons, feel free to use the existing code to create a fork for Joomla! 1.5.
 
 ### How do I configure Community Builder to work together with BFStop
 
