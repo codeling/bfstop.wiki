@@ -27,6 +27,7 @@ If you .htaccess blocking enabled:
 * If you have only FTP access, download the file; otherwise (e.g. via ssh) you can directly edit the file
 * Open the file in an editor, find your IP address between the `# BEGIN Brute Force Stop Blocks` and the `# END Brute Force Stop Blocks` (prefixed with "deny from "), and remove the line.
 * If you have FTP access, you will have to re-upload the file
+* **Note:** .htaccess blocking works *in addition* to blocking via database. So you also have to go through one of the options mentioned above to get rid of the database block entry. 
 
 ### What can I do if something doesn't work as expected?
 It is always worth to take a look at your webserver and php logfile first; if there's nothing there, enable logging on plugin side (see [How do I turn on logging?](https://github.com/codeling/bfstop/wiki/FAQ#how-do-i-turn-on-logging) ); repeat the process which leads to the unexpected behavior, and see if something meaningful turns up in the logfile; possibly you can then already resolve the problem yourself.
