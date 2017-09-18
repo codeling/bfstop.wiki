@@ -7,13 +7,13 @@ BFStop blocks an IP address if it sees too many failed login attempts from that 
 * The *Block threshold* setting determines how many unsuccessful login attempts lead to a block; the interval checked for such attempts can be configured via the *Check interval* setting, see below. The default is to block after 10 attempts.
 
 Advanced blocking options:
-* *Active for* In case you only want to use BFStop for logging and/or blocking either Frontend or Backend, you can configure this here. By default, BFStop will protect the Backend as well as the Frontend from Brute Force attacks.
-* *Enable Blocking* In case you only want to use BFStop for logging the failed login attempts, you can disable blocking with this setting. By default, blocking is enabled.
+* *Active for*: In case you only want to use BFStop for logging and/or blocking either Frontend or Backend, you can configure this here. By default, BFStop will protect the Backend as well as the Frontend from Brute Force attacks.
+* *Enable Blocking*: In case you only want to use BFStop for logging the failed login attempts, you can disable blocking with this setting. By default, blocking is enabled.
 * *Permanent after* determines after how many temporary blocks (for the duration specified via *Block Duration*, see above), an IP address is blocked permanently.
-* *Check interval* - The interval for which failed attempts from the same IP address are considered for blocking. If this is set to one day, a user could try the number of attempts specified under "Block threshold" in a single day before getting blocked; if he tries a single login per day, he won't get blocked. The default is "unlimited" (introduced with BFStop 1.5.0; previously the "Bluck Duration" was also used for this purpose).
-* *Blocked message* - A custom message to be shown once a block is in place. The default message is "Your IP address has been blocked because there were too many unsuccessful login attempts in a short time.".
-  * *Show IP* - if enabled, the client's IP as perceived by the server is shown in  the blocked message. By default, this is disabled
-* *Use HTTP Error* When enabled, BFStop will send a 403 (Forbidden) HTTP status code when a blocked client tries to access Joomla!. Otherwise, the status code will be 200. By default, this setting is enabled.
+* *Check interval*: The interval for which failed attempts from the same IP address are considered for blocking. If this is set to one day, a user could try the number of attempts specified under "Block threshold" in a single day before getting blocked; if he tries a single login per day, he won't get blocked. The default is "unlimited" (introduced with BFStop 1.5.0; previously the "Bluck Duration" was also used for this purpose).
+* *Blocked message*: A custom message to be shown once a block is in place. The default message is "Your IP address has been blocked because there were too many unsuccessful login attempts in a short time.".
+  * *Show IP*: if enabled, the client's IP as perceived by the server is shown in  the blocked message. By default, this is disabled
+* *Use HTTP Error*: When enabled, BFStop will send a 403 (Forbidden) HTTP status code when a blocked client tries to access Joomla!. Otherwise, the status code will be 200. By default, this setting is enabled.
 
 These settings can be configured via the BFStop page in the Plugin section (on the "Plugin" and "Advanced" tabs), or, starting with BFStop 1.5.0, also via the BFStop component page.
 
@@ -26,7 +26,7 @@ BFStop can be configured to use an .htaccess file for blocking for better perfor
 
 To support legitimate users, BFStop can show additional hints. There are two options for this:
 * *Remaining attempts* shows a message about the number of attempts a user has before he will get blocked. Note that this might also help attackers better plan their attempts. By default, this is disabled.
-* *Passwort reset reminder* users can be shown a message to rather use the *reset password* feature than risk getting blocked. This can be configured here to be shown either never, always, or when 1 or 2 attempts are left. The default is to not show this message.
+* *Passwort reset reminder*: Users can be shown a message to rather use the *reset password* feature than risk getting blocked. This can be configured here to be shown either never, always, or when 1 or 2 attempts are left. The default is to not show this message.
 
 ## Adaptive Delay
 
