@@ -1,5 +1,14 @@
-## Changes 1.2.0 -> 1.3.0beta1
-** In the plugin (bfstop)**
+## Changes 1.4.1 -> 1.5.0
+**To be done**
+
+## Changes 1.4.0 -> 1.4.1
+**To be done**
+
+## Changes 1.3.0 -> 1.4.0
+**To be done**
+
+## Changes 1.2.0 -> 1.3.0
+**In the plugin (bfstop)**
 
 File language/[en-GB]/[en-GB].plg_system_bfstop.ini, added lines:
 ```
