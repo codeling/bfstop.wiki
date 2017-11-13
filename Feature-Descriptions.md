@@ -10,7 +10,7 @@ Advanced blocking options:
 * *Active for*: In case you only want to use BFStop for logging and/or blocking either Frontend or Backend, you can configure this here. By default, BFStop will protect the Backend as well as the Frontend from Brute Force attacks.
 * *Enable Blocking*: In case you only want to use BFStop for logging the failed login attempts, you can disable blocking with this setting. By default, blocking is enabled.
 * *Permanent after* determines after how many temporary blocks (for the duration specified via *Block Duration*, see above), an IP address is blocked permanently.
-* *Check interval*: The interval for which failed attempts from the same IP address are considered for blocking. If this is set to one day, a user could try the number of attempts specified under "Block threshold" in a single day before getting blocked; if he tries a single login per day, he won't get blocked. The default is "unlimited" (introduced with BFStop 1.5.0; previously the "Bluck Duration" was also used for this purpose).
+* *Check interval*: The interval for which failed attempts from the same IP address are considered for blocking. If this is set to one day, a user could try the number of attempts specified under *Block threshold* in a single day before getting blocked. The default is "unlimited" (this setting was introduced with BFStop 1.5.0; previously the *Block Duration* was also used for this purpose).
 * *Blocked message*: A custom message to be shown once a block is in place. The default message is "Your IP address has been blocked because there were too many unsuccessful login attempts in a short time.".
   * *Show IP*: if enabled, the client's IP as perceived by the server is shown in  the blocked message. By default, this is disabled
 * *Use HTTP Error*: When enabled, BFStop will send a 403 (Forbidden) HTTP status code when a blocked client tries to access Joomla!. Otherwise, the status code will be 200. By default, this setting is enabled.
@@ -20,7 +20,7 @@ These settings can be configured via the BFStop page in the Plugin section (on t
 ## Blocking via .htaccess
 BFStop can be configured to use an .htaccess file for blocking for better performance (since then the block is already happening at the webserver level without invoking Joomla!). These are the options affecting this feature:
 * *Use .htaccess*: when this is enabled and BFStop blocks an IP, it will try to enter it into a .htaccess file. For the path to the .htaccess file, see the ".htaccess path" option below. By default, this option is disabled.
-* *.htaccess path* specifies the path to the .htaccess file used for blocking (in case "Use .htaccess" is enabled). If empty, the root of the Joomla! installation will be used. Specify the .htaccess path here without 
+* *.htaccess path* specifies the path to the .htaccess file used for blocking (in case "Use .htaccess" is enabled). If empty, the root of the Joomla! installation will be used. Specify the full path to the desired .htaccess file here as a local file path. For the blocking to take effect, you have to make sure yourself that the .htaccess file resides in the Joomla! directory or in some directory above it.
 
 ## User Notifications
 
@@ -32,11 +32,11 @@ To support legitimate users, BFStop can show additional hints. There are two opt
 
 This feature is intended to be a measure against distributed attacks, it is accessible through the "Delay" configuration page.
 
-If enabled, then the more failed logins there are per hour (in general, not from a single IP), the longer the delay that's used before a failed login response is shown.
-Every failed login response message is per default delayed for the standard "delay" time.
+If enabled, then the more failed logins there are per hour (in general, not necessarily from a single IP), the longer the delay that's used before a failed login response is shown.
+Every failed login response message is per default delayed for the standard *Delay* time (if a value other than 0 is specified there).
 As soon as the attacks per hour go over the *Minimum threshold*, the adaptive threshold linearly increases, and reaches the maximum of *Maximum delay* seconds when *Maximum threshold* is reached.
 
-When *Adaptive delay* is set to disabled (as it is by default), all settings below don't have any effect, only the *Delay* is also used by itself for delaying the response each failed login attempt.
+When *Adaptive delay* is set to disabled (as it is by default), all settings below don't have any effect, only the *Delay* is also used by itself for delaying the response to each failed login attempt.
 
 This adaptive delay procedure is also described in the mouse-over-hint for *Adaptive delay*.
 A short discussion of each parameter is given in the mouse-over hints.
