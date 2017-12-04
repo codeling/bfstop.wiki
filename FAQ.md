@@ -88,4 +88,4 @@ See https://github.com/codeling/bfstop/issues/72
 
 ### How can I support bfstop?
 
-I used to experiment with donations, but as it just is a fun project I to do in my spare time, I do not accept monetary donations. I would however be very happy about feedback in [bfstop's Joomla! Extensions Directory entry](http://extensions.joomla.org/extensions/extension/access-a-security/site-security/brute-force-stop) or, preferred in case it is a bug or feature request, in the [issues section here on github](https://github.com/codeling/bfstop/issues).
+I used to experiment with donations, but as it just is a fun project I to do in my spare time, I currently do not accept monetary donations, and do not plan to do so any time soon. I would however be very happy about feedback in [bfstop's Joomla! Extensions Directory entry](http://extensions.joomla.org/extensions/extension/access-a-security/site-security/brute-force-stop) or, preferred in case it is a bug or feature request, in the [issues section here on github](https://github.com/codeling/bfstop/issues).
