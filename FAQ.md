@@ -93,7 +93,9 @@ Therefore, there is a low probability that I will implement this. Under some spe
 
 ### Which Joomla! versions does BFStop support?
 
-BFStop aims at supporting the currently actively maintained versions. Currently (1.4.6), it should run on Joomla! 3 - 5. Support for Joomla! 5 is basic and currently relies on the compatibility plugin being enabled, see [this issue](https://github.com/codeling/bfstop/issues/201).
+Basically, BFStop aims at supporting the range of currently actively maintained Joomla versions; see [the release notes](https://github.com/codeling/bfstop/releases) as well as the [Changelog](https://github.com/codeling/bfstop/blob/main/CHANGELOG) for remarks on which Joomla! versions were the first to be compatible with specific Joomla! versions; as a quick overview: BFStop development started with Joomla! versions 2.5/3.0. Version 1.4.2 was the first released version compatible with Joomla! 4; the current version 1.4.6 is the first to support Joomla! 5. Support for Joomla! 5 in this version is basic and relies on the compatibility plugin being enabled, see [this issue](https://github.com/codeling/bfstop/issues/201). The first fully Joomla! 5 compatible version (that is, without the compatibility plugin) will be the soon-to-be-released BFStop version 1.5.0.
+
+Typically, backwards compatibility is kept a while after the support for a version is dropped (but it is not actively maintained anymore). Currently for example, J4 and J5 are actively supported, while support for J3 is slowly phasing out. For the upcoming BFStop version 1.5.0, there are currently plans to release two variants: one for Joomla! 3.x and one for Joomla! >= 4.
 
 
 ### How do I configure Community Builder to work together with BFStop?
