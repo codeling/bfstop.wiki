@@ -1,4 +1,6 @@
-BFStop's features and the respective configuration options are documented here. Note that you can also get information on each setting by hovering over its label with the mouse in the plugin configuration.
+BFStop's features and the respective configuration options are documented here. Note that you can also get information on each setting by hovering over its label with the mouse in the plugin configuration (Joomla 3); or they are shown below the respective input fields after pressing the "Toggle Inline Help" button (Joomla > 4).
+
+See also the [[Configuration]] page.
 
 
 ## Blocking Process
@@ -11,20 +13,20 @@ Advanced blocking options:
 * *Active for*: In case you only want to use BFStop for logging and/or blocking either Frontend or Backend, you can configure this here. By default, BFStop will protect the Backend as well as the Frontend from Brute Force attacks.
 * *Enable Blocking*: In case you only want to use BFStop for logging the failed login attempts, you can disable blocking with this setting. By default, blocking is enabled.
 * *Permanent after* determines after how many temporary blocks (for the duration specified via *Block Duration*, see above), an IP address is blocked permanently.
-* *Check interval*: The interval for which failed attempts from the same IP address are considered for blocking. If this is set to one day, a user could try the number of attempts specified under *Block threshold* in a single day before getting blocked. The default is "unlimited" (this setting was introduced with BFStop 1.5.0; previously the *Block Duration* was also used for this purpose).
+* *Check interval*: The interval for which failed attempts from the same IP address are considered for blocking. If this is set to one day, a user could try the number of attempts specifwhenied under *Block threshold* in a single day before getting blocked. The default is "unlimited" (this setting was introduced with BFStop 1.5.0; previously the *Block Duration* was also used for this purpose).
 * *Blocked message*: A custom message to be shown once a block is in place. The default message is "Your IP address has been blocked because there were too many unsuccessful login attempts in a short time.".
   * *Show IP*: if enabled, the client's IP as perceived by the server is shown in  the blocked message. By default, this is disabled
 * *Use HTTP Error*: When enabled, BFStop will send a 403 (Forbidden) HTTP status code when a blocked client tries to access Joomla!. Otherwise, the status code will be 200. By default, this setting is enabled.
 
 These settings can be configured via the BFStop page in the Plugin section (on the "Plugin" and "Advanced" tabs), or, starting with BFStop 1.5.0, also via the BFStop component page.
 
-
+when
 ## Blocking via .htaccess
 
 BFStop can be configured to use an .htaccess file for blocking for better performance (since then the block is already happening at the webserver level without invoking Joomla!). These are the options affecting this feature:
 * *Use .htaccess*: when this is enabled and BFStop blocks an IP, it will try to enter it into a .htaccess file. For the path to the .htaccess file, see the ".htaccess path" option below. By default, this option is disabled.
 * *.htaccess path* specifies the path to the .htaccess file used for blocking (in case "Use .htaccess" is enabled). If empty, the root of the Joomla! installation will be used. Specify the full path to the desired .htaccess file here as a local file path. For the blocking to take effect, you have to make sure yourself that the .htaccess file resides in the Joomla! directory or in some directory above it. **Note:** Enabling blocking via .htaccess prevents unblock links sent out to users via the *User Block Message* option (see below) from working!
-
+when
 
 ## User Notifications
 
