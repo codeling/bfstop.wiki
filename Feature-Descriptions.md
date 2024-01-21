@@ -1,5 +1,6 @@
 BFStop's features and the respective configuration options are documented here. Note that you can also get information on each setting by hovering over its label with the mouse in the plugin configuration.
 
+
 ## Blocking Process
 
 BFStop blocks an IP address if it sees too many failed login attempts from that address. This process can be completely configured.
@@ -17,16 +18,21 @@ Advanced blocking options:
 
 These settings can be configured via the BFStop page in the Plugin section (on the "Plugin" and "Advanced" tabs), or, starting with BFStop 1.5.0, also via the BFStop component page.
 
+
 ## Blocking via .htaccess
+
 BFStop can be configured to use an .htaccess file for blocking for better performance (since then the block is already happening at the webserver level without invoking Joomla!). These are the options affecting this feature:
 * *Use .htaccess*: when this is enabled and BFStop blocks an IP, it will try to enter it into a .htaccess file. For the path to the .htaccess file, see the ".htaccess path" option below. By default, this option is disabled.
-* *.htaccess path* specifies the path to the .htaccess file used for blocking (in case "Use .htaccess" is enabled). If empty, the root of the Joomla! installation will be used. Specify the full path to the desired .htaccess file here as a local file path. For the blocking to take effect, you have to make sure yourself that the .htaccess file resides in the Joomla! directory or in some directory above it.
+* *.htaccess path* specifies the path to the .htaccess file used for blocking (in case "Use .htaccess" is enabled). If empty, the root of the Joomla! installation will be used. Specify the full path to the desired .htaccess file here as a local file path. For the blocking to take effect, you have to make sure yourself that the .htaccess file resides in the Joomla! directory or in some directory above it. **Note:** Enabling blocking via .htaccess prevents unblock links sent out to users via the *User Block Message* option (see below) from working!
+
 
 ## User Notifications
 
-To support legitimate users, BFStop can show additional hints. There are two options for this:
-* *Remaining attempts* shows a message about the number of attempts a user has before he will get blocked. Note that this might also help attackers better plan their attempts. By default, this is disabled.
-* *Passwort reset reminder*: Users can be shown a message to rather use the *reset password* feature than risk getting blocked. This can be configured here to be shown either never, always, or when 1 or 2 attempts are left. The default is to not show this message.
+To support legitimate users, BFStop can show additional hints. There are three options for this:
+* *Remaining attempts* (on "Advanced" page) shows a message about the number of attempts a user has before he will get blocked. Note that this might also help attackers better plan their attempts. By default, this is disabled.
+* *Passwort reset reminder* (on "Advanced" page): Users can be shown a message to rather use the *reset password* feature than risk getting blocked. This can be configured here to be shown either never, always, or when 1 or 2 attempts are left. The default is to not show this message.
+* *User Block Message*  (on "Notification" page): Sends an email to the registered email if an IP address was blocked using an existing user name. This email provides an unblock link (clicking on this link in the mail leads to the block being lifted). Note that unblocking does not work if blocking via .htaccess is enabled (see above), as this prevents also the unblock link from getting through to Joomla.
+
 
 ## Adaptive Delay
 
@@ -47,6 +53,8 @@ The unit of *Minimum threshold* and *Maximum threshold* is attacks per hour.
 
 For upcoming versions there are plans to improve the defence against distributed attachs through adaptive failed login allowances (which are probably more effective than delaying response), see here: #76
 
+
 ## Cleanup
+
 Over time, BFStop's log of failed login attempts can grow quite large. Therefore, it has built-in capabilities to prune old entries. Use the following setting to enable pruning:
 * *Prune old attempts* determines the number of weeks that entries are kept for. Pruning will delete all entries that are older than the given amount of weeks. If set to 0, pruning is disabled (this is the default).
