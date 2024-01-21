@@ -31,7 +31,7 @@ BFStop can be configured to use an .htaccess file for blocking for better perfor
 To support legitimate users, BFStop can show additional hints. There are three options for this:
 * *Remaining attempts* (on "Advanced" page) shows a message about the number of attempts a user has before he will get blocked. Note that this might also help attackers better plan their attempts. By default, this is disabled.
 * *Passwort reset reminder* (on "Advanced" page): Users can be shown a message to rather use the *reset password* feature than risk getting blocked. This can be configured here to be shown either never, always, or when 1 or 2 attempts are left. The default is to not show this message.
-* *User Block Message*  (on "Notification" page): Sends an email to the registered email if an IP address was blocked using an existing user name. This email provides an unblock link (clicking on this link in the mail leads to the block being lifted). Note that unblocking does not work if blocking via .htaccess is enabled (see above), as this prevents also the unblock link from getting through to Joomla.
+* *User Block Message*  (on "Notification" page): Sends an email to the registered email if an IP address was blocked using an existing user name. This email provides an unblock link (clicking on this link in the mail leads to the block being lifted). **Note:** Unblocking does not work if blocking via .htaccess is enabled (see above), as this prevents also the unblock link from getting through to Joomla.
 
 
 ## Adaptive Delay
