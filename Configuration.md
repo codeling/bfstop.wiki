@@ -3,6 +3,8 @@ You might have to scroll down in the list or go to one of the next pages to reac
 Most of the options can be left at their default value. The only thing that you *must* do
 to enable the plugin is to set it's status to published.
 
+See also the [[Feature Descriptions]] page, which describes bfstop's configuration options grouped by features.
+
 It is however also a good idea to configure a recipient for notifications from the plugin,
 e.g. for when an IP address is blocked because of too many login attempts from that IP
 Address; do so under the "Basic" options on the right.
@@ -23,6 +25,7 @@ There are also "advanced" settings if you need them (check the according section
 * You can configure a "Delay" after each failed login attempt before the answer is sent out, so that brute force attackers are slowed down (though they might just open multiple connections to circumvent that, therefore its questionable whether there is any benefit in doing so)
 * If "User Block Message" setting is enabled, then whenever an IP address is blocked, and the failed login was tried for an existing user, there will be an email sent to the email address set for that user, giving the chance to unblock the IP address again. Default: disabled
 * With "Blocked msgs per day" and "Failed msgs per day" you can determine how many notifications per day you want to receive, separately for blocked IP addresses and for failed login attempts. It is **not** recommended to choose unlimited for the "Failed msgs per day", especially if you have choosen to disable blocking. In case of a brute force attack, you might receive hundreds or even thousands of eMails!
-* With the "Logging" setting, you can choose if you want to enable logging for the whole bfstop package; there are several options to choose determining the level of detail in logging messages you will get. Please not values further down in the list will cause more entries in the logfile; if you have many failed login attempts, the logfile could get huge! A good compromise between trying to log helpful information and not getting to many logentries is setting it to "Warning" or "Error". Default: Error
+* With the "Logging" setting, you can choose if you want to enable logging for the whole bfstop package; there are several options to choose determining the level of detail in logging messages you will get. Please not values further down in the list will cause more entries in the logfile; if you have many failed login attempts, 
+For a groupedthe logfile could get huge! A good compromise between trying to log helpful information and not getting to many logentries is setting it to "Warning" or "Error". Default: Error
 
 Don't forget to save the options!
