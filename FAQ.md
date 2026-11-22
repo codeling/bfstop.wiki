@@ -91,6 +91,10 @@ as was reported for the Login Failed Log extension, see here: http://docs.joomla
 Therefore, there is a low probability that I will implement this. Under some special circumstances (when you want to do some statistics about used passwords in attacks, I guess?) this might be useful; but for the general usecase it is not needed.
 
 
+### Why are there no delay options in BFStop 2.0?
+
+BFStop 2.0.0 answers failed logins at once; the *Delay* and *Adaptive Delay* settings of 1.x are gone. A delayed answer keeps one of the server's PHP workers busy for the whole delay. Attackers send their attempts in parallel and don't wait for the answer, so the delay hardly slowed them down, but it could be used to make the site unavailable. Blocking works as before, and an account attacked from many addresses now gets those addresses blocked sooner. To slow clients down, use the rate limiting of your web server (e.g. nginx's `limit_req`). Details: [[Why No Delay Options in 2.0]] and [[Design Decision No Response Delays]].
+
 ### Which Joomla! versions does BFStop support?
 
 Basically, BFStop aims at supporting the range of currently actively maintained Joomla versions; see [the release notes](https://github.com/codeling/bfstop/releases) as well as the [Changelog](https://github.com/codeling/bfstop/blob/main/CHANGELOG) for remarks on which Joomla! versions were the first to be compatible with specific Joomla! versions; as a quick overview: BFStop development started with Joomla! versions 2.5/3.0. Version 1.4.2 was the first released version compatible with Joomla! 4; the current version 1.4.6 is the first to support Joomla! 5. Support for Joomla! 5 in this version is basic and relies on the compatibility plugin being enabled, see [this issue](https://github.com/codeling/bfstop/issues/201). The first fully Joomla! 5 compatible version (that is, without the compatibility plugin) will be the soon-to-be-released BFStop version 1.5.0.

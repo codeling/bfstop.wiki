@@ -1,4 +1,4 @@
-## Test delay
+## Test distributed attack on one account (2.0: addresses blocked sooner)
 ## Test infinite block duration
 ## Test custom block message
 ## Test 5 minute block duration

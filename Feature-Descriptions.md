@@ -38,6 +38,8 @@ To support legitimate users, BFStop can show additional hints. There are three o
 
 ## Adaptive Delay
 
+> **Removed in BFStop 2.0.0** (together with *Delay*): failed logins are answered at once. A delayed answer keeps a PHP worker of the server busy, which attackers can use to make the site unavailable, while it hardly slows down attackers who send their attempts in parallel. See [[Why No Delay Options in 2.0]] and [[Design Decision No Response Delays]]. Against distributed attacks, 2.0.0 offers *Distributed Attacks on One Account* (see below). The rest of this section describes BFStop 1.x.
+
 This feature is intended to be a measure against distributed attacks, it is accessible through the "Delay" configuration page.
 
 If enabled, then the more failed logins there are per hour (in general, not necessarily from a single IP), the longer the delay that's used before a failed login response is shown.
@@ -53,7 +55,17 @@ The unit of all delays (*Delay*, *Maximum delay*) is seconds.
 
 The unit of *Minimum threshold* and *Maximum threshold* is attacks per hour.
 
-For upcoming versions there are plans to improve the defence against distributed attachs through adaptive failed login allowances (which are probably more effective than delaying response), see here: #76
+BFStop 2.0.0 replaces this with adaptive failed login allowances (#76), see the next section.
+
+
+## Distributed Attacks on One Account (BFStop 2.0.0)
+
+An attacker can spread the attempts against one account over many addresses, so that no single address reaches the block threshold. BFStop 2.0.0 therefore also counts failed logins per username, across all addresses. The settings are on the tab *Distributed Attacks on One Account* of *Components → Brute Force Stop → Settings*:
+* *Detect Distributed Attacks on One Account*: whether to count failed logins per username at all. Enabled by default.
+* *Failed Attempts per Account* and *Counting Window (Minutes)*: this many failed logins for one username (by default 20), from any addresses, within this time (by default 60 minutes) make the account count as under attack.
+* *Risk Points While Under Attack*: while the account is under attack, each failed login for it scores this many more points of the risk score (by default 3). With the default *Block Threshold Change Per Risk Point* of 1 (tab *Adaptive Risk Scoring*), every address trying the account is blocked after 7 instead of 10 failed logins, and never after fewer than *Minimum Allowed Attempts*. 0 only writes the attack to the log.
+
+The account itself is never locked, and its owner's usual addresses are still trusted (*Known-IP Trust Points*). Until shortly before the release of 2.0.0, this "account-level throttle" delayed the answer instead; see [[Design Decision No Response Delays]] for why that changed.
 
 
 ## Cleanup
