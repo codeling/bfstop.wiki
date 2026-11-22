@@ -1,7 +1,8 @@
-* **Does not seem to work with Cloudflare**. A User has reported that when using the cloudflare service for your site, the plugin somehow will not block properly. Any hints regarding this are highly welcome!
+The Known Issues page is documented separately for each major version of BFStop. Please choose yours:
 
-* **Unknown support status for databases other than MySQL**. The plugin was only tested with a MySQL database, could fail miserably with other systems (this concerns Joomla > 3.0, as Joomla < 3.0 supports only MySQL anyway as far as I know, J3.0 supports Postgres and MS SQL). So far there either seem to have been no problems on these or no demand, since no issue was reported to me regarding this. [Postgres compatibility checks](https://github.com/codeling/bfstop/issues/206) are on the plan for version 1.6.0.
+| Version | Joomla! | Page |
+|---|---|---|
+| **BFStop 2.x** (upcoming, 2.0.0 not released yet) | 5.4 and 6 | **[[Known issues 2.x]]** |
+| **BFStop 1.5.x** (current stable release) | 4 and 5.0–5.3 | **[[Known issues 1.5]]** |
 
-* **Change of notification configuration settings** Between version 1.1.1 and 1.2.0 the notification configuration settings changed; if a single user was configured to be notified before, with an update to 1.2.0, the configuration will result in no notifications being sent out anymore; the notification has to be configured again (see also the hint on the [[download page|Download-and-Installation]]).
-
-* **Limited IPv6 support**: Only single IPv6 addresses are supported; for IPv4, also CIDR suffix notation for subnets is supported, but not yet for IPv6 (see also https://github.com/codeling/bfstop/issues/142).
+Not sure which version you have? Look for "Brute Force Stop" in *System → Manage → Extensions*. In BFStop 2.x, the *About* tab of *Components → Brute Force Stop → Settings* shows it too. Updating from 1.x? See [[Upgrading to 2.0]].

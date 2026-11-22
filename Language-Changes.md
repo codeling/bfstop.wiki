@@ -1,3 +1,49 @@
+## Changes 1.5.2 -> 2.0.0
+All translations were completed for 2.0.0: the language check (`tests/lint/check-language.php`, run by CI) reports no missing keys for any language. If you maintain a translation of your own, compare it with the English files; the main changes are listed here.
+
+**Files and locations.** Plugin, component and package are one repository now (see [[Developer Notes]]). The language files are in:
+* `plugin/language/xx-XX/` (xx-XX.plg_system_bfstop.ini, xx-XX.plg_system_bfstop.sys.ini)
+* `component/admin/language/xx-XX/` (was `admlang/` in com_bfstop)
+* `component/site/language/xx-XX/` (was `site/language/` in com_bfstop)
+* new: `task/language/en-GB/` (Task - Brute Force Stop) and `library/language/en-GB/` (Brute Force Stop Library), English only so far
+
+Most settings are shown by the component now, but their labels and descriptions kept their `PLG_SYSTEM_BFSTOP_*` keys in the plugin's .sys.ini; the new settings have `COM_BFSTOP_SETTINGS_*` keys in the component's .ini. Many existing descriptions were rewritten (e.g. `PLG_SYSTEM_BFSTOP_NOTIFY_BLOCKED_USER_DESC`, `PLG_SYSTEM_BFSTOP_ENABLED_FOR_ORIGIN_DESC`, `PLG_SYSTEM_BFSTOP_USE_HTTP_ERROR_DESC`, `PLG_SYSTEM_BFSTOP_BLOCKED_IP_ADDRESS_BODY`).
+
+**In the plugin**, file [en-GB].plg_system_bfstop.sys.ini:
+
+Removed lines (the delay settings, and the combined "Frontend and Backend" option):
+```
+PLG_SYSTEM_BFSTOP_DELAY_FIELDSET_LABEL, PLG_SYSTEM_BFSTOP_DELAY_DURATION_LABEL, PLG_SYSTEM_BFSTOP_DELAY_DURATION_DESC,
+PLG_SYSTEM_BFSTOP_ADAPTIVE_DELAY_LABEL, PLG_SYSTEM_BFSTOP_ADAPTIVE_DELAY_DESC, PLG_SYSTEM_BFSTOP_ADAPTIVE_DELAY_MAX_LABEL,
+PLG_SYSTEM_BFSTOP_ADAPTIVE_DELAY_MAX_DESC, PLG_SYSTEM_BFSTOP_ADAPTIVE_DELAY_THRSH_MIN_LABEL, PLG_SYSTEM_BFSTOP_ADAPTIVE_DELAY_THRSH_MIN_DESC,
+PLG_SYSTEM_BFSTOP_ADAPTIVE_DELAY_THRSH_MAX_LABEL, PLG_SYSTEM_BFSTOP_ADAPTIVE_DELAY_THRSH_MAX_DESC, PLG_SYSTEM_BFSTOP_ENABLED_FOR_BOTH
+```
+Added lines:
+```
+PLG_SYSTEM_BFSTOP_SETTINGS_MOVED_LABEL, PLG_SYSTEM_BFSTOP_SETTINGS_MOVED_DESC, PLG_SYSTEM_BFSTOP_ENABLED_FOR_API,
+PLG_SYSTEM_BFSTOP_NOTIFY_BLOCKED_USER_KNOWN, PLG_SYSTEM_BFSTOP_NOTIFY_BLOCKED_USER_ANY,
+PLG_SYSTEM_BFSTOP_NOTIFY_FAILED_ONLY_EXISTING_LABEL, PLG_SYSTEM_BFSTOP_NOTIFY_FAILED_ONLY_EXISTING_DESC,
+PLG_SYSTEM_BFSTOP_PROXY_FIELDSET_LABEL, PLG_SYSTEM_BFSTOP_USE_PROXY_LABEL, PLG_SYSTEM_BFSTOP_USE_PROXY_DESC,
+PLG_SYSTEM_BFSTOP_PROXY_HEADER_SOURCE_LABEL, PLG_SYSTEM_BFSTOP_PROXY_HEADER_SOURCE_DESC,
+PLG_SYSTEM_BFSTOP_PROXY_IP_LABEL, PLG_SYSTEM_BFSTOP_PROXY_IP_DESC
+```
+File [en-GB].plg_system_bfstop.ini, added lines (messages of the update, the uninstallation and the login):
+```
+PLG_SYSTEM_BFSTOP_UPDATE_2_0_0_HINT, PLG_SYSTEM_BFSTOP_UPDATE_2_0_0_API_HINT, PLG_SYSTEM_BFSTOP_UPDATE_2_0_0_DELAYS_REMOVED,
+PLG_SYSTEM_BFSTOP_UPDATE_HTACCESS_NOT_REWRITTEN, PLG_SYSTEM_BFSTOP_UPDATE_MIGRATION_FAILED,
+PLG_SYSTEM_BFSTOP_UNINSTALL_HTACCESS_NOT_REMOVED, PLG_SYSTEM_BFSTOP_SITE_ADDRESS_NOT_SET, PLG_SYSTEM_BFSTOP_LOGIN_UNAVAILABLE
+```
+
+**In the component**, file [en-GB].com_bfstop.ini (admin):
+
+Keys without the `COM_BFSTOP_` prefix were renamed to have it: `BLOCKED_PERMANENTLY`, `BLOCKED_UNTIL`, `BLOCK_EXPIRED_AT`, `UNBLOCKED_STATE`, `UNBLOCK_SUCCESS`, `UNBLOCK_FAILED`, `TEST_MAIL_BODY`, `TEST_MAIL_SUBJECT`, `TEST_NOTIFICATION`, `TEST_NOTIFICATION_SUCCESS`, `TEST_NOTIFICATION_FAILED` (now with a `%s` for the reason). Removed: `SETTINGS_VIEW_HINT`, `UNBLOCK_INVALIDID`.
+
+About 170 keys were added, for the new settings (`COM_BFSTOP_SETTINGS_*`: block mode, progressive block duration, IPv6, logging, risk scoring, distributed attacks, GeoIP, nginx deny file, the address check of the proxy tab, the About tab), the username statistics (`COM_BFSTOP_USERNAMESTATS_*`), deleting old failed logins (`COM_BFSTOP_FAILEDLOGIN_PURGE_*`, `..._AUTOPURGE_*`), the log view (`COM_BFSTOP_LOG_*`), the .htaccess check (`COM_BFSTOP_HTACCESS_CHECK_*`), warnings (`COM_BFSTOP_WARNING_*`), the User Actions Log (`COM_BFSTOP_ACTIONLOG_*`) and validation messages.
+
+File [en-GB].com_bfstop.sys.ini, added: `COM_BFSTOP_USERNAMESTATS`.
+
+File [en-GB].com_bfstop.ini (site): the keys got the `COM_BFSTOP_` prefix (`COM_BFSTOP_UNBLOCKTOKEN_HEADING`, `..._FAILED`, `..._SUCCESS`, `..._INVALID`); added `COM_BFSTOP_UNBLOCKTOKEN_CONFIRM`, `COM_BFSTOP_UNBLOCKTOKEN_BUTTON`, `COM_BFSTOP_UNBLOCKTOKEN_WRONG_IP`.
+
 ## Changes 1.4.1 -> 1.5.0
 **To be done**
 

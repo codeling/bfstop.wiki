@@ -1,15 +1,8 @@
-BFStop requires Joomla >= 2.5.7 to run.
+The Download and Installation page is documented separately for each major version of BFStop. Please choose yours:
 
-You will usually want to use the latest stable release package (including the core plugin and a supporting component) from [the release page](https://github.com/codeling/bfstop/releases).
+| Version | Joomla! | Page |
+|---|---|---|
+| **BFStop 2.x** (upcoming, 2.0.0 not released yet) | 5.4 and 6 | **[[Download and Installation 2.x]]** |
+| **BFStop 1.5.x** (current stable release) | 4 and 5.0–5.3 | **[[Download and Installation 1.5]]** |
 
-You can also find older releases there. In case you are looking for the latest development snapshot, or an older version, see [[Specific Versions]].
-
-**Notice**: If you had versions prior to 1.2.0 of bfstop installed, and had configured a single user to receive notifications, you will have to reconfigure notification in the plugin configuration after an upgrade to a version >= 1.2.0!
-
-# Installation
-* In the Joomla! administration backend, click the "Extensions" menu entry.
-* Select the downloaded zip file
-* Upload&Install
-* Don't forget to [[publish and configure|Configuration]] the plugin
-
-If there are any errors during download or installation, please report them in the [issue tracker](https://github.com/codeling/bfstop/issues).
+Not sure which version you have? Look for "Brute Force Stop" in *System → Manage → Extensions*. In BFStop 2.x, the *About* tab of *Components → Brute Force Stop → Settings* shows it too. Updating from 1.x? See [[Upgrading to 2.0]].
